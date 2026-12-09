@@ -1,6 +1,306 @@
 {
- "updated_utc": "2026-12-09T07:59:13Z",
+ "updated_utc": "2026-12-09T23:20:29Z",
  "items": [
+  {
+   "id": "gn:CBMiswFBVV95cUxQaWtVdll2b0JkTTRuNHJZVDRwR0NXNE96dWtkYjA1dkI2UWdQM2ZldzVLZkZkckxKbG1qa05RaEs4R3EyTjB3dnYyRlRiTGtDb3VGZXBNdkNqRWtiSkN3U1p3dkVTTS1wWFh5RFo4LWZXMXRLSTRTcW00dnRTaXJmaHY2VGhkZTZmbFVmeTdyVHBGNzdQUTRad3ZjS2hmdEFMbVlpNGU1TldneXZ2ZFNfbmlTaw",
+   "kind": "news",
+   "lang": "es",
+   "title": "Mantendrán ayuda alimentaria en cuatro provincias tras el sismo",
+   "source": "Panamá América",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaWtVdll2b0JkTTRuNHJZVDRwR0NXNE96dWtkYjA1dkI2UWdQM2ZldzVLZkZkckxKbG1qa05RaEs4R3EyTjB3dnYyRlRiTGtDb3VGZXBNdkNqRWtiSkN3U1p3dkVTTS1wWFh5RFo4LWZXMXRLSTRTcW00dnRTaXJmaHY2VGhkZTZmbFVmeTdyVHBGNzdQUTRad3ZjS2hmdEFMbVlpNGU1TldneXZ2ZFNfbmlTaw?oc=5",
+   "published_utc": "2026-12-09T22:28:15Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMi0wFBVV95cUxNdEdQNFZPNlg4aTM2VEtvTU9pUG1YaXh2ZzFKbHZPa2JNMUVxc3psTXVua2RjMEktN3FuYTMwMkExdEtkaHgxVmg3TEpjTl8zRmpqY3hnNmg2WTd6d1pMVmZpWTdtNFZXeW1Lcm1HUHJEd0lrcEZWLVhUa2tsd21fRldmLTY4bEF4cWRDTnh6ZEEtbmstbm5QcWR4S1ZibC1pMVZ4YXZvWC1tUjM2Y21tRGxUTWRXOTY2aGFPd09nYnIzTnp0Vmh3TFJZZEVkYm02NHZJ0gHYAUFVX3lxTE5qU0J0eUxBWU9xTDRTNWhKRzVNajMtbUlKMl9PS1NIR2I5Q0ZodzJ1a0VRbWpSXzBMaDRhWTNzSmlVb3ZpM3FNekI4YVZmZjB3cG8wU051TURMY3RQTEJSTEY4dGpqLWxYNkRrd3ZQSXBfSTB5QWJWNkI5S2ZPeXNqT1dPSEQydGlPS0tkbk1zcERtRjFjaWZpc1p3WVA0V2NzMTBVU1p6Vi1DYTV5ZTFSMkYtNXhOQVRUWHVQTGhZMkJtVTFTQk90akFKZ01IbWZaQ0NnOFRxWQ",
+   "kind": "news",
+   "lang": "es",
+   "title": "CAPADESO y el Banco de Alimentos Panamá ponen en marcha Nutriendo Vidas tras el Sismo para apoyar a familias afectadas",
+   "source": "Tvn Panamá",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdEdQNFZPNlg4aTM2VEtvTU9pUG1YaXh2ZzFKbHZPa2JNMUVxc3psTXVua2RjMEktN3FuYTMwMkExdEtkaHgxVmg3TEpjTl8zRmpqY3hnNmg2WTd6d1pMVmZpWTdtNFZXeW1Lcm1HUHJEd0lrcEZWLVhUa2tsd21fRldmLTY4bEF4cWRDTnh6ZEEtbmstbm5QcWR4S1ZibC1pMVZ4YXZvWC1tUjM2Y21tRGxUTWRXOTY2aGFPd09nYnIzTnp0Vmh3TFJZZEVkYm02NHZJ0gHYAUFVX3lxTE5qU0J0eUxBWU9xTDRTNWhKRzVNajMtbUlKMl9PS1NIR2I5Q0ZodzJ1a0VRbWpSXzBMaDRhWTNzSmlVb3ZpM3FNekI4YVZmZjB3cG8wU051TURMY3RQTEJSTEY4dGpqLWxYNkRrd3ZQSXBfSTB5QWJWNkI5S2ZPeXNqT1dPSEQydGlPS0tkbk1zcERtRjFjaWZpc1p3WVA0V2NzMTBVU1p6Vi1DYTV5ZTFSMkYtNXhOQVRUWHVQTGhZMkJtVTFTQk90akFKZ01IbWZaQ0NnOFRxWQ?oc=5",
+   "published_utc": "2026-12-09T21:39:25Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMikAFBVV95cUxOT1V5ajR3dFA5TmlRQWpyQ0dlUlRtWEFMQjVORmpyRGpFMnFlZUtEYWNuTXVqNVBZa2NtN3NnYlRrZjAzM01JaTI2TU1maFZ1NS1JQmkxbVdmSmtVOUlSTk45d2xCTE9laHEtNm9yS3M1OG9CU3FuQlIzb18wMmhrcmE0WWs3RnlKbFVwOWpJa24",
+   "kind": "news",
+   "lang": "en",
+   "title": "M3.8 earthquake strikes near La Arena, Panama",
+   "source": "cedarnews.net",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1V5ajR3dFA5TmlRQWpyQ0dlUlRtWEFMQjVORmpyRGpFMnFlZUtEYWNuTXVqNVBZa2NtN3NnYlRrZjAzM01JaTI2TU1maFZ1NS1JQmkxbVdmSmtVOUlSTk45d2xCTE9laHEtNm9yS3M1OG9CU3FuQlIzb18wMmhrcmE0WWs3RnlKbFVwOWpJa24?oc=5",
+   "published_utc": "2026-12-09T21:01:09Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMilAFBVV95cUxQSFBEYTV0OEc3UzlEYjZJcExFLXdEXzJNSXFJRjdKM29Ta0xJbEpqUkNLUVN6QjJJQ0sweDBXMTBrZ3RuWlVZWkxUdTRBSVItazBlUzhhVmxDSm1FMFZ4WGRyYlVyeV9yb2JmaE1mNTlOSGxIUW5NeU4za21qSWdUMTJ0Mzh2eHhHa2pRempfOUtZOEVC",
+   "kind": "news",
+   "lang": "es",
+   "title": "Sismo de magnitud 3,8 cerca de La Arena, Panamá",
+   "source": "cedarnews.net",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSFBEYTV0OEc3UzlEYjZJcExFLXdEXzJNSXFJRjdKM29Ta0xJbEpqUkNLUVN6QjJJQ0sweDBXMTBrZ3RuWlVZWkxUdTRBSVItazBlUzhhVmxDSm1FMFZ4WGRyYlVyeV9yb2JmaE1mNTlOSGxIUW5NeU4za21qSWdUMTJ0Mzh2eHhHa2pRempfOUtZOEVC?oc=5",
+   "published_utc": "2026-12-09T21:01:08Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMingFBVV95cUxObXRaaGc3NzdGSHFNcjU4MGp0eEZ3eUlhVnBXS3FRRHFZQlhXTlljcl9MR1V1MnRWUHpnd29sNzNPb1RnZDVEZU1DUnRQRWZab3ZyMHE5M1AzaDRXd0hUWkFUNFN3a1VYRnUydWo2ZU42RVlCLWYzTmNCb0ZPS0RrMVBlQjViTXN5U0hXbjZYWnJLOFR2ZlpiMTkyV21udw",
+   "kind": "news",
+   "lang": "en",
+   "title": "Light mag. 3.3 earthquake - North Pacific Ocean, 47 km south of Sona, Provincia de Veraguas, Panama, on Wednesday, Dec 9, 2026, at 02:40 pm (GMT -5)",
+   "source": "Volcano Discovery",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObXRaaGc3NzdGSHFNcjU4MGp0eEZ3eUlhVnBXS3FRRHFZQlhXTlljcl9MR1V1MnRWUHpnd29sNzNPb1RnZDVEZU1DUnRQRWZab3ZyMHE5M1AzaDRXd0hUWkFUNFN3a1VYRnUydWo2ZU42RVlCLWYzTmNCb0ZPS0RrMVBlQjViTXN5U0hXbjZYWnJLOFR2ZlpiMTkyV21udw?oc=5",
+   "published_utc": "2026-12-09T19:52:54Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMinwFBVV95cUxPdEF6QUdJaWRHd3dhQkJfNUx4MWFVUFZYZEhncG9lX21EUlpHNy1GbWVKbEpnZnBrTlFpbl95cVFzNVo0ZFZudGtHV0FGS1g0WTk1TTZOUkFvWUJXWHVUa1RWSTFIWW5SZmI0a2hEaDBVbG9kWVlKbzhRMFU1Z255WEhfbzdSZzN3RUJWQUYzazdnNXI3S0w4Q0JyanVTZU0",
+   "kind": "news",
+   "lang": "es",
+   "title": "Terremoto leve mag. 3.3 - Océano Pacífico Norte, 47 km al sur de Sona, Veraguas, Panamá, Wednesday 9 Dec 2026 a las 14:40 (GMT -5)",
+   "source": "Volcano Discovery",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdEF6QUdJaWRHd3dhQkJfNUx4MWFVUFZYZEhncG9lX21EUlpHNy1GbWVKbEpnZnBrTlFpbl95cVFzNVo0ZFZudGtHV0FGS1g0WTk1TTZOUkFvWUJXWHVUa1RWSTFIWW5SZmI0a2hEaDBVbG9kWVlKbzhRMFU1Z255WEhfbzdSZzN3RUJWQUYzazdnNXI3S0w4Q0JyanVTZU0?oc=5",
+   "published_utc": "2026-12-09T19:52:42Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMiwgFBVV95cUxPbTlLODM0a2hrWWVDRHM1T1BXbzBkQ1Y1MEFDRlFCUUFqUldSYlgxcUdiQmdJQmhjNXlXZTZtLURFQjVsVU9oYXRSYXJfeW5LYzFwRlctYmtNdmFPeHR0RmYtTGNRd1hvRVc3MVpPTDdSRVM0MzJET3I5Z0hOazRhT2lJcjljZU9EblQtc3hEdnVEY1BFR3BGZTRQazY0UTVSTDBMdzVnaU5UMU84cFlGVENZeU5lVzlTTVlRV0M1VTU3QdIBxwFBVV95cUxNVG01d3pMQzdEc1J0bjlfekR3eUVnV0Ewa3U3RVR4U2lNUGd5VVNXOHJSWTNGeXNnQl9OekUwZGNlcTA2X0JLS0hDanF4SlF5ZG04R0RUTmFlOHpEMVVXeDVKV0piT3p2U21kVmkwRUxDc1FvZHJhMUVzb3B6S2d1SzlkWVhPbjRZYmJhOGdRdXBwNFlsYXJQZjRqaDdoejgwLTAxU1hQV18xXzVzaFlRYXlTT3RadDdKT3RzRmp3S1UyZ1FTQnNV",
+   "kind": "news",
+   "lang": "es",
+   "title": "Falla Azuero-Soná supera las 1,900 réplicas a dos meses del sismo 7.5",
+   "source": "La Estrella de Panamá",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbTlLODM0a2hrWWVDRHM1T1BXbzBkQ1Y1MEFDRlFCUUFqUldSYlgxcUdiQmdJQmhjNXlXZTZtLURFQjVsVU9oYXRSYXJfeW5LYzFwRlctYmtNdmFPeHR0RmYtTGNRd1hvRVc3MVpPTDdSRVM0MzJET3I5Z0hOazRhT2lJcjljZU9EblQtc3hEdnVEY1BFR3BGZTRQazY0UTVSTDBMdzVnaU5UMU84cFlGVENZeU5lVzlTTVlRV0M1VTU3QdIBxwFBVV95cUxNVG01d3pMQzdEc1J0bjlfekR3eUVnV0Ewa3U3RVR4U2lNUGd5VVNXOHJSWTNGeXNnQl9OekUwZGNlcTA2X0JLS0hDanF4SlF5ZG04R0RUTmFlOHpEMVVXeDVKV0piT3p2U21kVmkwRUxDc1FvZHJhMUVzb3B6S2d1SzlkWVhPbjRZYmJhOGdRdXBwNFlsYXJQZjRqaDdoejgwLTAxU1hQV18xXzVzaFlRYXlTT3RadDdKT3RzRmp3S1UyZ1FTQnNV?oc=5",
+   "published_utc": "2026-12-09T19:40:00Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMiwAFBVV95cUxPY1R5ajhnYUhnc0Y4Xzk2VFhsNlI0aWE2Ym1KZnIta3d4TVBySkxzcXJzbHE5SDdFb0NqZGlySmZ5ei1kMlhoWGI5U3B6MlFDeXNOdkpwLUNnR0VDN1VtWFdaSWpDSXhJY0RocmR0Q0ZPUVVvT3Jva2s4VEc1d3FpWkxULUNuTVhCbnNaQWRKMVdDUV9JT1RDS09nMnY2N3NmVGZIeDdlc2pYRVFTMmF2SXExWElYaEZSclhjZ3ZDeXU",
+   "kind": "news",
+   "lang": "es",
+   "title": "Cerca de 1,500 personas siguen en albergues a dos meses del sismo del 9 de octubre",
+   "source": "TVN Panamá",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY1R5ajhnYUhnc0Y4Xzk2VFhsNlI0aWE2Ym1KZnIta3d4TVBySkxzcXJzbHE5SDdFb0NqZGlySmZ5ei1kMlhoWGI5U3B6MlFDeXNOdkpwLUNnR0VDN1VtWFdaSWpDSXhJY0RocmR0Q0ZPUVVvT3Jva2s4VEc1d3FpWkxULUNuTVhCbnNaQWRKMVdDUV9JT1RDS09nMnY2N3NmVGZIeDdlc2pYRVFTMmF2SXExWElYaEZSclhjZ3ZDeXU?oc=5",
+   "published_utc": "2026-12-09T18:56:05Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMingFBVV95cUxNcl9ZZmRDZWRTZXZLZ1J4WWtuWTllcXQwWTBkbUV3b3NjWUZMY0xRclZWUlZfeko5TGJoRUNTclJyb0JlMGd0RmYyMk01TFdYMzdIOFJDWl91cHE2TFZ5aEhMZE84LUc0cl83NDBIdEhsejF5RHVGT01SREFvYzkweGgxcGZGQWJ5a29CajFpU2xFa2hJZ0lxVGN5YnVfZw",
+   "kind": "news",
+   "lang": "en",
+   "title": "Light mag. 3.7 earthquake - 52 km southwest of Chitre, Provincia de Herrera, Panama, on Wednesday, Dec 9, 2026, at 03:55 pm (GMT -5)",
+   "source": "Volcano Discovery",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcl9ZZmRDZWRTZXZLZ1J4WWtuWTllcXQwWTBkbUV3b3NjWUZMY0xRclZWUlZfeko5TGJoRUNTclJyb0JlMGd0RmYyMk01TFdYMzdIOFJDWl91cHE2TFZ5aEhMZE84LUc0cl83NDBIdEhsejF5RHVGT01SREFvYzkweGgxcGZGQWJ5a29CajFpU2xFa2hJZ0lxVGN5YnVfZw?oc=5",
+   "published_utc": "2026-12-09T18:47:45Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMingFBVV95cUxOSll4WmZoWVlPQ0ZUNHFDTjkwb0ZyUjRDM0JIWjJ1OWxhOVQ0VlJHVkRhellfTS1qZkw4SEVZZmZVc0hlRS1HSFEzanZObzhaTVhjMVRBNnRWQTlMTVgzQUQ2UEliSHhSNXRhRmZTWFU5OTkxM1hhTE1aazJpN0ZqYlA1MTVYYXkwSFN3a0ctaXNXdHpnWlZfek82S2FMQQ",
+   "kind": "news",
+   "lang": "en",
+   "title": "Light Mag. 3.7 Earthquake - Panama on Wednesday, Dec 9, 2026, at 01:37 pm (GMT -5)",
+   "source": "Volcano Discovery",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSll4WmZoWVlPQ0ZUNHFDTjkwb0ZyUjRDM0JIWjJ1OWxhOVQ0VlJHVkRhellfTS1qZkw4SEVZZmZVc0hlRS1HSFEzanZObzhaTVhjMVRBNnRWQTlMTVgzQUQ2UEliSHhSNXRhRmZTWFU5OTkxM1hhTE1aazJpN0ZqYlA1MTVYYXkwSFN3a0ctaXNXdHpnWlZfek82S2FMQQ?oc=5",
+   "published_utc": "2026-12-09T18:45:15Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMikgFBVV95cUxPeS1STFRSUFRpbnNGWWoyTzVnOHBMY1lRYXhsOFlVb0Z0TUp4ZWNiaUZZOV9HM1oxQm5leUVpNUtsZDhEdldqeERMd2ZQcTdnUFU1Z0NaSUJOS0x0WXY5RHJlMHlibmJTcTRsemtwSXlpR2Rqc0FDYjlZeWZUaXRXTm9NSURmeWN1WU1SWldJMC13QQ",
+   "kind": "news",
+   "lang": "es",
+   "title": "Terremoto en Tonosí: ¿Hasta cuándo habrá réplicas? Esto responde Geociencias",
+   "source": "TVN Panamá",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeS1STFRSUFRpbnNGWWoyTzVnOHBMY1lRYXhsOFlVb0Z0TUp4ZWNiaUZZOV9HM1oxQm5leUVpNUtsZDhEdldqeERMd2ZQcTdnUFU1Z0NaSUJOS0x0WXY5RHJlMHlibmJTcTRsemtwSXlpR2Rqc0FDYjlZeWZUaXRXTm9NSURmeWN1WU1SWldJMC13QQ?oc=5",
+   "published_utc": "2026-12-09T18:30:29Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMirgFBVV95cUxNZnhidUtHM1hCWTJhWmZZTk52blM1M2JoVGNYZlV1bzY0Tjk0UXZaZ3VtVEhfelNuajZIYUpoUl91ZDJYUUhWQjJUTU1Ya1NDWnhieHBtUWJ2RHdNcGZ2SE45MzRSYW5FYmhNMk1oWC03SzJuUmxfRFEzOUstekJLaVNNLXUyYUJzbjJyTWFIa0dGR3pJeVRXbzNJR1VWaDdLMVJLdTJqWlBGdk1hT3fSAbMBQVVfeXFMUGlac1czclpPTFVfVXF5MmV0TWNMZG95SzlIanBpNWEzYVo0ZFoyTUZRQV9UTTk1UEFxYVVQNnI1ZkI0RVItUE93WlBieXhvX0ZjYk56YXZENnBGN1c3QkNCU3B6ZUR5SnJIcjdfZHNvOTNPUS0yVUtONVdNMjBNOHRYZEhibDFOQURQNE50cjZZV0dFRHRlQ0tiSVJST0FHTmhmYV8zWmctWUs4VzQ0bG5saDA",
+   "kind": "news",
+   "lang": "es",
+   "title": "Sismo de magnitud 4.5 se registró al oeste de Penonomé, provincia de Coclé",
+   "source": "Telemetro",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZnhidUtHM1hCWTJhWmZZTk52blM1M2JoVGNYZlV1bzY0Tjk0UXZaZ3VtVEhfelNuajZIYUpoUl91ZDJYUUhWQjJUTU1Ya1NDWnhieHBtUWJ2RHdNcGZ2SE45MzRSYW5FYmhNMk1oWC03SzJuUmxfRFEzOUstekJLaVNNLXUyYUJzbjJyTWFIa0dGR3pJeVRXbzNJR1VWaDdLMVJLdTJqWlBGdk1hT3fSAbMBQVVfeXFMUGlac1czclpPTFVfVXF5MmV0TWNMZG95SzlIanBpNWEzYVo0ZFoyTUZRQV9UTTk1UEFxYVVQNnI1ZkI0RVItUE93WlBieXhvX0ZjYk56YXZENnBGN1c3QkNCU3B6ZUR5SnJIcjdfZHNvOTNPUS0yVUtONVdNMjBNOHRYZEhibDFOQURQNE50cjZZV0dFRHRlQ0tiSVJST0FHTmhmYV8zWmctWUs4VzQ0bG5saDA?oc=5",
+   "published_utc": "2026-12-09T18:00:00Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMif0FVX3lxTE9jbEV0RmotamdySWloTzFRQkIzRDNkZHlzbElpZVVLdlNNS09WLVM3THVrZWNXNVRqMUVVMU55bmFtSUJwWWdLS1NXaW5zZzN2VlA2NlM3Qmwxa3VsTS1jb3diNk5LWEtWVDE4dGVrVWNXSGxueVVkRmRLZm9DdXc",
+   "kind": "news",
+   "lang": "es",
+   "title": "Panamá: Dos Meses Después del Terremoto",
+   "source": "ReliefWeb",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jbEV0RmotamdySWloTzFRQkIzRDNkZHlzbElpZVVLdlNNS09WLVM3THVrZWNXNVRqMUVVMU55bmFtSUJwWWdLS1NXaW5zZzN2VlA2NlM3Qmwxa3VsTS1jb3diNk5LWEtWVDE4dGVrVWNXSGxueVVkRmRLZm9DdXc?oc=5",
+   "published_utc": "2026-12-09T16:38:57Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMinwFBVV95cUxNaHczcDlhcTQ2b2s3Wm5kWUJCV2F0bk5ZS0hqWFBFOW1EMDE1MGJNbFR1TnVkeTYydXNBSTVMSVJHendFTklOSGZRU2lWd1pTSXhubmREbUxodnR4SFVaVTBGampFZldudV9ZQm9yR0xibm9qS0tNb3A0b0NVMzFnaTNjTUZZSXAycDZGSkFHcXoxUXFnU1ZxYXVZZDY4NDg",
+   "kind": "news",
+   "lang": "es",
+   "title": "Terremoto leve mag. 3.4 - 38 km al suroeste de Las Tablas, Los Santos, Panamá, Wednesday 9 Dec 2026 a las 05:58 (GMT -5)",
+   "source": "Volcano Discovery",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaHczcDlhcTQ2b2s3Wm5kWUJCV2F0bk5ZS0hqWFBFOW1EMDE1MGJNbFR1TnVkeTYydXNBSTVMSVJHendFTklOSGZRU2lWd1pTSXhubmREbUxodnR4SFVaVTBGampFZldudV9ZQm9yR0xibm9qS0tNb3A0b0NVMzFnaTNjTUZZSXAycDZGSkFHcXoxUXFnU1ZxYXVZZDY4NDg?oc=5",
+   "published_utc": "2026-12-09T16:38:05Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMingFBVV95cUxQNDQ1YmZ6NnRtY185ek9VT1lPTUFhdXI4cDJjclJMQXgyRk41ZFo5aEM2emZRVUNmQTdmT3Z4OU1FY1YzSUdDc09BdkNnN01RMy1JeGRMT0tnWFlNVDYzaHVCd2xXb2pRQXhqYlVZaEhzd1paN0VfaDU3bjF2cUxmcG1INUNvWFhwaDVKLXg5SE5Ea0xtcVdzcWNldGV5dw",
+   "kind": "news",
+   "lang": "en",
+   "title": "Light mag. 3.4 earthquake - 38 km southwest of Las Tablas, Provincia de Los Santos, Panama, on Wednesday, Dec 9, 2026, at 05:58 am (GMT -5)",
+   "source": "Volcano Discovery",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNDQ1YmZ6NnRtY185ek9VT1lPTUFhdXI4cDJjclJMQXgyRk41ZFo5aEM2emZRVUNmQTdmT3Z4OU1FY1YzSUdDc09BdkNnN01RMy1JeGRMT0tnWFlNVDYzaHVCd2xXb2pRQXhqYlVZaEhzd1paN0VfaDU3bjF2cUxmcG1INUNvWFhwaDVKLXg5SE5Ea0xtcVdzcWNldGV5dw?oc=5",
+   "published_utc": "2026-12-09T16:29:15Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMi5AFBVV95cUxQeHNTRzVJTnhpYUppd0haQmZPZUpRSm13VUttVXdoNWE5Ylp6NVJmeko0dGhuS3d2eW5CemNHZ3oweVFucVFyYURTNGxuc3FmSnJGODUzbFFROVZiRTZYVnZYaHV2XzlLcE1ST0VvWWR1dnFScmdpeGNRUDlHNnF5WTk5Q3c1WUJ6MEkzeEN5X2pJRnBKQkFFZE1Gd24yUUtWSklDdnZRNkh4UHFvQWdxQmxMeklDdFRfT2RzY2JJbkpPR0g0TWpiR3JJRW4tcDNFQTZOVS13YWpVSVN6d1dCS19VSXDSAf8BQVVfeXFMTjE5YkY4dFNUdUVMWWJjVnpzSFQySnlsdV9oUXVPY1Q1elh3VXI4X2VWT0NDUUdSb3dsR21aQ1Q4SFFSeXE5cGRYSlY1cnJ2R3RoVFhIS2NjdmVBOVBtSTJfU2pKQnJMclgzdjZVZVJlY2pzaTFJVnRVQzdRNTNfcTc3NzlhQjEzWUJMeG1ubHhzY0xTZUQ5YXpxQVRrRFlWMkhiZXNaNVpaUFdwWkpOSDQyQW9fTlFIcnlHN2gxYVhuWUpJU3RHRWhLUWhwbVBGLXdlNzBCTHR1ajkyNHVQei11RndnMUxxVmh5dWlCbkcybVFyWGVZMUl0dTZGY2Y0",
+   "kind": "news",
+   "lang": "es",
+   "title": "Familias panameñas afectadas por el terremoto del 9 de octubre reciben nuevas viviendas y ayudas económicas",
+   "source": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeHNTRzVJTnhpYUppd0haQmZPZUpRSm13VUttVXdoNWE5Ylp6NVJmeko0dGhuS3d2eW5CemNHZ3oweVFucVFyYURTNGxuc3FmSnJGODUzbFFROVZiRTZYVnZYaHV2XzlLcE1ST0VvWWR1dnFScmdpeGNRUDlHNnF5WTk5Q3c1WUJ6MEkzeEN5X2pJRnBKQkFFZE1Gd24yUUtWSklDdnZRNkh4UHFvQWdxQmxMeklDdFRfT2RzY2JJbkpPR0g0TWpiR3JJRW4tcDNFQTZOVS13YWpVSVN6d1dCS19VSXDSAf8BQVVfeXFMTjE5YkY4dFNUdUVMWWJjVnpzSFQySnlsdV9oUXVPY1Q1elh3VXI4X2VWT0NDUUdSb3dsR21aQ1Q4SFFSeXE5cGRYSlY1cnJ2R3RoVFhIS2NjdmVBOVBtSTJfU2pKQnJMclgzdjZVZVJlY2pzaTFJVnRVQzdRNTNfcTc3NzlhQjEzWUJMeG1ubHhzY0xTZUQ5YXpxQVRrRFlWMkhiZXNaNVpaUFdwWkpOSDQyQW9fTlFIcnlHN2gxYVhuWUpJU3RHRWhLUWhwbVBGLXdlNzBCTHR1ajkyNHVQei11RndnMUxxVmh5dWlCbkcybVFyWGVZMUl0dTZGY2Y0?oc=5",
+   "published_utc": "2026-12-09T15:44:00Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMiuwFBVV95cUxQakYwWl9hNkQ1Qmd1alpodkNtR3VpcjNvZVVabWF5TzR0XzVUOHFtZHp5X2VFN0VraDM5VDJSQWtMcm9KWGdaRG5RSXN1Y3VTQnZuVm14Zmh5NDd4NlkxVkx6c2Z1aFdfVkp1Z2NvWjh1aE5QMjZjYzFuQy1kTFF0R2pJMGhOYUoyMFNhcmRuSFpGWnhrUkFwbG1CeVg4MnRHY0l4clJLNlE1Vl9YazllQnRaZUE3QjA2NDRj",
+   "kind": "news",
+   "lang": "es",
+   "title": "Dos meses del sismo: así avanza la recuperación de las zonas afectadas",
+   "source": "Panamá América",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakYwWl9hNkQ1Qmd1alpodkNtR3VpcjNvZVVabWF5TzR0XzVUOHFtZHp5X2VFN0VraDM5VDJSQWtMcm9KWGdaRG5RSXN1Y3VTQnZuVm14Zmh5NDd4NlkxVkx6c2Z1aFdfVkp1Z2NvWjh1aE5QMjZjYzFuQy1kTFF0R2pJMGhOYUoyMFNhcmRuSFpGWnhrUkFwbG1CeVg4MnRHY0l4clJLNlE1Vl9YazllQnRaZUE3QjA2NDRj?oc=5",
+   "published_utc": "2026-12-09T15:24:10Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMivgFBVV95cUxNX09xRWwtQ2o5VjFsWGVKMkhZckxiZld0TWtxVXdZSmx0Rlg4M2dZbXpyV2lRMFAyV1luNnBLd215VVFqX09LN0dyQUJlUDZhekxkSGJzZklEYi00VnBYVXp4ekJTZzQyeW5nTFFnbzRPR1FINWVqX1dtMk1OWG1QaVh4alpDQ2JiemxJVS1EWl83T3l0bVF1RHdQVlExcEk1dWxmX0pXbUpSLWJDdk5xOU5Mc2dwTXA2bzJQUnF30gHDAUFVX3lxTFB6d2gyOXJKRnh5T1M1ZGxIcHNLMm04NF9JMTVuaERxSXdzMFMyZ0V1UWMyYmU5Z2EtUVVtWGdRSVdmNEhvVWpoN3JKb3JtOVB2TnJKU0VmTDczNmNpVjkwSFo1TXdJSkdDT2c4VU85TUJfR05sYkdoWTZ2bnNUVVVacW8wNnI5b3NkNHhDd0dVcV9zODlENGg2YU1jckJzNlBXaC1jdG52ZFlfMkpvdzhrUTdFQXIxUFdfYWxWdElla1FkYw",
+   "kind": "news",
+   "lang": "es",
+   "title": "Red de 100 sensores analizará la falla del sismo de 7.5 en Azuero",
+   "source": "La Estrella de Panamá",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX09xRWwtQ2o5VjFsWGVKMkhZckxiZld0TWtxVXdZSmx0Rlg4M2dZbXpyV2lRMFAyV1luNnBLd215VVFqX09LN0dyQUJlUDZhekxkSGJzZklEYi00VnBYVXp4ekJTZzQyeW5nTFFnbzRPR1FINWVqX1dtMk1OWG1QaVh4alpDQ2JiemxJVS1EWl83T3l0bVF1RHdQVlExcEk1dWxmX0pXbUpSLWJDdk5xOU5Mc2dwTXA2bzJQUnF30gHDAUFVX3lxTFB6d2gyOXJKRnh5T1M1ZGxIcHNLMm04NF9JMTVuaERxSXdzMFMyZ0V1UWMyYmU5Z2EtUVVtWGdRSVdmNEhvVWpoN3JKb3JtOVB2TnJKU0VmTDczNmNpVjkwSFo1TXdJSkdDT2c4VU85TUJfR05sYkdoWTZ2bnNUVVVacW8wNnI5b3NkNHhDd0dVcV9zODlENGg2YU1jckJzNlBXaC1jdG52ZFlfMkpvdzhrUTdFQXIxUFdfYWxWdElla1FkYw?oc=5",
+   "published_utc": "2026-12-09T15:13:24Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMilgFBVV95cUxNcTdMWHFhY1hSSzRsOURseFA1QTBnVkFmN1hnQUp6cG1fLWhPb2xQdGE5NXJJMElRZUd6RGppcHZWcGt1YldsTTIxdTRVT196YkZBbTdUZmJCZDEyZXBjNTkyRWVFTjFtVDJGSlRfZzJFdHEtU1MtaFNINGFEbDZtZmFDazhSQS1zSm1QbGhDUncxX0lpWWc",
+   "kind": "news",
+   "lang": "es",
+   "title": "Vídeo | Terremoto en Veraguas: nueve casas fueron destruidas en Paraíso 3 y llega maquinaria - www.tvn-2.com",
+   "source": "www.tvn-2.com",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcTdMWHFhY1hSSzRsOURseFA1QTBnVkFmN1hnQUp6cG1fLWhPb2xQdGE5NXJJMElRZUd6RGppcHZWcGt1YldsTTIxdTRVT196YkZBbTdUZmJCZDEyZXBjNTkyRWVFTjFtVDJGSlRfZzJFdHEtU1MtaFNINGFEbDZtZmFDazhSQS1zSm1QbGhDUncxX0lpWWc?oc=5",
+   "published_utc": "2026-12-09T14:36:05Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMiiAFBVV95cUxQaVJvZHJFRWdfajhtUXBGWGFjUUNDZzJRTHlvaEEwUzBGNWd0WWoxMDZZWklZX1JoRC1KaGowMGpTcGdoUExIUmpMdE5kNDAwd1p6VUNYbW54U0gySXVKS1hkYVBLekRCNnA1MVBYVnd1V0V6aWRHUTliZG02a3ZoNUNyTThmYUtJ",
+   "kind": "news",
+   "lang": "es",
+   "title": "Dos meses después del sismo, familias de Soná esperan la reconstrucción de nueve viviendas",
+   "source": "TVN Panamá",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaVJvZHJFRWdfajhtUXBGWGFjUUNDZzJRTHlvaEEwUzBGNWd0WWoxMDZZWklZX1JoRC1KaGowMGpTcGdoUExIUmpMdE5kNDAwd1p6VUNYbW54U0gySXVKS1hkYVBLekRCNnA1MVBYVnd1V0V6aWRHUTliZG02a3ZoNUNyTThmYUtJ?oc=5",
+   "published_utc": "2026-12-09T14:31:52Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMi0AFBVV95cUxPakpTSTNIUFdfMWJCT2dCU2JILXdjQ0RrSjZjUWJ3SmZQNjNFOWc0TFRBVFlUWS1JZ3JqaS03UERSM1F4LUdHaTdlMzRXcnYyRkhqVFR0S0NHMjV1bThzdnZma3ByellRZzQ2dWhYZEtQM3doWUoxTHN4UDBBNXpZZm5CSXp4cU1Kd0JsU09uaW1qWTBJNDBvblRYOG4xTjd4LXhjZ3Y1Vkx4aHhjRWhmN0JwSy1NZzFLcmthZms3ZUY5WEJvcDdTZnhpNFlkQzhY",
+   "kind": "news",
+   "lang": "es",
+   "title": "Leve sismo de magnitud 2.8 sacude la zona de Lublin (voivodato de Lublin)",
+   "source": "Volcano Discovery",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPakpTSTNIUFdfMWJCT2dCU2JILXdjQ0RrSjZjUWJ3SmZQNjNFOWc0TFRBVFlUWS1JZ3JqaS03UERSM1F4LUdHaTdlMzRXcnYyRkhqVFR0S0NHMjV1bThzdnZma3ByellRZzQ2dWhYZEtQM3doWUoxTHN4UDBBNXpZZm5CSXp4cU1Kd0JsU09uaW1qWTBJNDBvblRYOG4xTjd4LXhjZ3Y1Vkx4aHhjRWhmN0JwSy1NZzFLcmthZms3ZUY5WEJvcDdTZnhpNFlkQzhY?oc=5",
+   "published_utc": "2026-12-09T14:24:19Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMi0AFBVV95cUxOb2wtdEEyaGZGazdXMVVPTjRvVXdSTWNZNWxBYTVoNHR5bzhfMjcyazBHRmxudW94OUV5Q2VKV1d6TDBXVlZnb1JvYUlZaUhoQm0yamU1YWFtQnVxQjRjYnhyTHJoMHRyZHNFcFJFMFE5RTJyTXpHc1drS0pVMEtIZ0lDaDRTeXcyVU91eVpFdGI3Ri1KSnBSY09JbG5fNGlJT254akxzSm5QNU5sNnliUnVGQ2xEMmpQQkJpMnFFTGM4OTRMSUpDeHRXdjk3aFdi0gHQAUFVX3lxTE5vbC10QTJoZkZrN1cxVU9ONG9Vd1JNY1k1bEFhNWg0dHlvOF8yNzJrMEdGbG51b3g5RXlDZUpXV3pMMFdWVmdvUm9hSVlpSGhCbTJqZTVhYW1CdXFCNGNieHJMcmgwdHJkc0VwUkUwUTlFMnJNekdzV2tLSlUwS0hnSUNoNFN5dzJVT3V5WkV0YjdGLUpKcFJjT0lsbl80aUlPbnhqTHNKblA1Tmw2eWJSdUZDbEQyalBCQmkycUVMYzg5NExJSkN4dFd2OTdoV2I",
+   "kind": "news",
+   "lang": "es",
+   "title": "Incendio consume depósito en Soná, donde los bomberos enfrentan dificultades tras el terremoto",
+   "source": "Telemetro",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb2wtdEEyaGZGazdXMVVPTjRvVXdSTWNZNWxBYTVoNHR5bzhfMjcyazBHRmxudW94OUV5Q2VKV1d6TDBXVlZnb1JvYUlZaUhoQm0yamU1YWFtQnVxQjRjYnhyTHJoMHRyZHNFcFJFMFE5RTJyTXpHc1drS0pVMEtIZ0lDaDRTeXcyVU91eVpFdGI3Ri1KSnBSY09JbG5fNGlJT254akxzSm5QNU5sNnliUnVGQ2xEMmpQQkJpMnFFTGM4OTRMSUpDeHRXdjk3aFdi0gHQAUFVX3lxTE5vbC10QTJoZkZrN1cxVU9ONG9Vd1JNY1k1bEFhNWg0dHlvOF8yNzJrMEdGbG51b3g5RXlDZUpXV3pMMFdWVmdvUm9hSVlpSGhCbTJqZTVhYW1CdXFCNGNieHJMcmgwdHJkc0VwUkUwUTlFMnJNekdzV2tLSlUwS0hnSUNoNFN5dzJVT3V5WkV0YjdGLUpKcFJjT0lsbl80aUlPbnhqTHNKblA1Tmw2eWJSdUZDbEQyalBCQmkycUVMYzg5NExJSkN4dFd2OTdoV2I?oc=5",
+   "published_utc": "2026-12-09T13:39:00Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMi2wFBVV95cUxPSTA2RFMzN0wwYVFTZFQ2NVRLSk1vWTlSbHhIU3gzUm9TclF3WUliTlgzQTVBMkpYb1plMGRvQ3lQUnhvOFF6UXkwREh3MlNIa3lmS3pySlZaTkZ5dkFOYXU3SGdBRmVVRDRnSmtRQ0g1UmVDN2JWTmllSGpJQm5kb1NlN05CUEhxajNBeVNmNFkycDFpSnp4SGphVkExZWtMaU1pSGNBOFZWemozQldMVi13aHZaSmZVcVNKRDVpek5JZ1RidGtwb25QeUc5WG4xS0hpZGM0cFc0RUk",
+   "kind": "news",
+   "lang": "es",
+   "title": "'El personal tiene que salir al patio': así trabaja el Municipio de Tonosí después del terremoto",
+   "source": "TVN Panamá",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSTA2RFMzN0wwYVFTZFQ2NVRLSk1vWTlSbHhIU3gzUm9TclF3WUliTlgzQTVBMkpYb1plMGRvQ3lQUnhvOFF6UXkwREh3MlNIa3lmS3pySlZaTkZ5dkFOYXU3SGdBRmVVRDRnSmtRQ0g1UmVDN2JWTmllSGpJQm5kb1NlN05CUEhxajNBeVNmNFkycDFpSnp4SGphVkExZWtMaU1pSGNBOFZWemozQldMVi13aHZaSmZVcVNKRDVpek5JZ1RidGtwb25QeUc5WG4xS0hpZGM0cFc0RUk?oc=5",
+   "published_utc": "2026-12-09T13:33:07Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMizAFBVV95cUxOV0RKeEZHRXFIQ2lVWVJWTHBqVjdvUU5kbFo3WjdvLVU3UTlkbkczQ1pNTHVqM2pvWWVJbXBsdGx4SktLNnlqOVJNVXdza0VnUGdJQXNZNXJGVks4TThuLWIxUExvYnlVQnRKNFNWZ0VHUEkyOGtNUnloM3ZtQ0h4NWZ2VXpNMWpIQ1hNNVV1Q3BzM3hyV1dZWmdYSm9EU3ZVTnlsZkFqRlVIaWZvakdfS2lOVWJrcVRfNFlvZXRmNXJYREd3M3FRTnNBWGc",
+   "kind": "news",
+   "lang": "en",
+   "title": "Minor mag. 1.8 earthquake - 52 km northwest of David, Provincia de Chiriqui, Panama, on Wednesday, Dec 9, 2026, at 03:46 am (GMT -5)",
+   "source": "Volcano Discovery",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOV0RKeEZHRXFIQ2lVWVJWTHBqVjdvUU5kbFo3WjdvLVU3UTlkbkczQ1pNTHVqM2pvWWVJbXBsdGx4SktLNnlqOVJNVXdza0VnUGdJQXNZNXJGVks4TThuLWIxUExvYnlVQnRKNFNWZ0VHUEkyOGtNUnloM3ZtQ0h4NWZ2VXpNMWpIQ1hNNVV1Q3BzM3hyV1dZWmdYSm9EU3ZVTnlsZkFqRlVIaWZvakdfS2lOVWJrcVRfNFlvZXRmNXJYREd3M3FRTnNBWGc?oc=5",
+   "published_utc": "2026-12-09T12:34:35Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMiywFBVV95cUxOSzNVSl90RjdfSDZEYUQ4eFBpOGZqd2NFNHByaUZwekg2TTNPeVc3VXFTbkpjZnd1Y19JRWdfM2wxQktfeWh0YWN6VGt5bS1fR3FZSThJd2NvQ1RxdnJ1dks4bTduRXRyNjdQU1l0eFZoc2MyLXlpX1Y4YURUelFiRXpad3duZ1Z6cHhnS0RMTktJLUo1bGNCRVIwWlJyczdHSkJKWkZNOFJtcU13cmhTNlAtTmVvaDAxZWJNR08zeXlaMUdqLS05eTFDYw",
+   "kind": "news",
+   "lang": "es",
+   "title": "Terremoto de magnitud 4.7 cerca de Bandar Lampung, Lampung, Indonesia",
+   "source": "Volcano Discovery",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSzNVSl90RjdfSDZEYUQ4eFBpOGZqd2NFNHByaUZwekg2TTNPeVc3VXFTbkpjZnd1Y19JRWdfM2wxQktfeWh0YWN6VGt5bS1fR3FZSThJd2NvQ1RxdnJ1dks4bTduRXRyNjdQU1l0eFZoc2MyLXlpX1Y4YURUelFiRXpad3duZ1Z6cHhnS0RMTktJLUo1bGNCRVIwWlJyczdHSkJKWkZNOFJtcU13cmhTNlAtTmVvaDAxZWJNR08zeXlaMUdqLS05eTFDYw?oc=5",
+   "published_utc": "2026-12-09T12:27:52Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMixwFBVV95cUxOQVhIZnNVM3Ntd1VIMklKaDNKZEtSc0ZFeVM4YjF5eUk4T3lRRnF1SjVoUFlLU0o4cFdGcGlrY3ZFeGF3M1ZHSm4yWFRSLVF4cmRFN2xFZU5OclFxTTdhXzZpVDJEMDdYZEcwLTlfRExvTEFTeV9KQ0xfU3VCaGFqb2Q5WTJOcVF2UXBqNGZfejlGanZGaExxWU4wa0NJekdOTDQwVWNsU3Zzb2Z2eF9SQUJRN0ZGakYwbzk0UjlCNDBtc3VPb1lZ",
+   "kind": "news",
+   "lang": "es",
+   "title": "Moderado sismo de magnitud 4.6 sacude la zona de Temuco (Provincia de Cautín, Araucanía)",
+   "source": "Volcano Discovery",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQVhIZnNVM3Ntd1VIMklKaDNKZEtSc0ZFeVM4YjF5eUk4T3lRRnF1SjVoUFlLU0o4cFdGcGlrY3ZFeGF3M1ZHSm4yWFRSLVF4cmRFN2xFZU5OclFxTTdhXzZpVDJEMDdYZEcwLTlfRExvTEFTeV9KQ0xfU3VCaGFqb2Q5WTJOcVF2UXBqNGZfejlGanZGaExxWU4wa0NJekdOTDQwVWNsU3Zzb2Z2eF9SQUJRN0ZGakYwbzk0UjlCNDBtc3VPb1lZ?oc=5",
+   "published_utc": "2026-12-09T11:29:38Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMiugFBVV95cUxONS1xLTJHaWNic2lqSTRLdlJ5R2lxOGxsNUxKOHZwUW9QTGlQNDlGZkt4dFBKWlZvZHRCdUJfNTI5LXVvcHF4S0I0QXlKbUNnMW9kaHM0N0d6RzIyY0E4Z0k3YlcwVFgxRzQ4UVVhS19ncXVHdEdLbHlfUFZDNkEwS3JKQ095TEV2T0dNZ0ZPMjNTWGdlZC1FV2tld2dLbU5UQXJPZVdfdmJRem1OZm1kMUFyZXJZaVhxWnfSAb8BQVVfeXFMT3JRTWVIUlFvSWRkZnVZRXF0VGxrWTAtVVV1WUhpbktzOUN1WW1BRlZQWE10NFNLVVY2WnhYZTJrUGx3SDRNZ2ZOMjNLNHNMaDFjTTEyNUZDemtmRFAtSXhfb1RnbXg3dG1zQzRXNlNZR0dVSG91TnUxMWVvQzA5NE1mc3JyOFRFOFJoTEoycTNJOVFXeW55VDh4akp4NVVUR1RBNnZtX29iRWttZ0p1S1pEeDFnaS1NWEx5OWZuY2M",
+   "kind": "news",
+   "lang": "es",
+   "title": "A dos meses del terremoto ¿Qué provincia tiene más casas en construcción tras el sismo en Panamá?",
+   "source": "Tvn Panamá",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONS1xLTJHaWNic2lqSTRLdlJ5R2lxOGxsNUxKOHZwUW9QTGlQNDlGZkt4dFBKWlZvZHRCdUJfNTI5LXVvcHF4S0I0QXlKbUNnMW9kaHM0N0d6RzIyY0E4Z0k3YlcwVFgxRzQ4UVVhS19ncXVHdEdLbHlfUFZDNkEwS3JKQ095TEV2T0dNZ0ZPMjNTWGdlZC1FV2tld2dLbU5UQXJPZVdfdmJRem1OZm1kMUFyZXJZaVhxWnfSAb8BQVVfeXFMT3JRTWVIUlFvSWRkZnVZRXF0VGxrWTAtVVV1WUhpbktzOUN1WW1BRlZQWE10NFNLVVY2WnhYZTJrUGx3SDRNZ2ZOMjNLNHNMaDFjTTEyNUZDemtmRFAtSXhfb1RnbXg3dG1zQzRXNlNZR0dVSG91TnUxMWVvQzA5NE1mc3JyOFRFOFJoTEoycTNJOVFXeW55VDh4akp4NVVUR1RBNnZtX29iRWttZ0p1S1pEeDFnaS1NWEx5OWZuY2M?oc=5",
+   "published_utc": "2026-12-09T10:00:07Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMi2AFBVV95cUxQQ3E5QU9lM2dBMU1lakp5YjJsTjNPNmpkbXBDNkV4N1MyT1ZDX3BZTURoXy1Pcmd3M2ZKQ2lRbk5HZ2NLVUQwYlRoU05wYXVqT2c4dF9zV2tQOERoeFZsTm9xdUxMNUJLUG8zTDJITU9LdzAxRUhHR0g0aV9xMFVlNTBkZG93RWphLWdGb3dFSlZTT3Q5Zzg0RGg1dUU1ZVh4TGhIbTlzZnBicGdGZ2o3UUhQUUFBWXBMY1E5dGlnbmdiZUItQ0plZHdMbTRlWmF2X1ljV0lpUDY",
+   "kind": "news",
+   "lang": "es",
+   "title": "Presidente Mulino y primera dama celebran el Día de la Madre en Ocú entregando casas a damnificados del terremoto",
+   "source": "Panama 24 Horas",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQ3E5QU9lM2dBMU1lakp5YjJsTjNPNmpkbXBDNkV4N1MyT1ZDX3BZTURoXy1Pcmd3M2ZKQ2lRbk5HZ2NLVUQwYlRoU05wYXVqT2c4dF9zV2tQOERoeFZsTm9xdUxMNUJLUG8zTDJITU9LdzAxRUhHR0g0aV9xMFVlNTBkZG93RWphLWdGb3dFSlZTT3Q5Zzg0RGg1dUU1ZVh4TGhIbTlzZnBicGdGZ2o3UUhQUUFBWXBMY1E5dGlnbmdiZUItQ0plZHdMbTRlWmF2X1ljV0lpUDY?oc=5",
+   "published_utc": "2026-12-09T08:17:22Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMinwFBVV95cUxPeEYxc3VocDJERXRNUTI5NUN1ZjY0T0huY2xIcThWUHZRTGtpSmNfT1ZhUmlBZzFiN0tySUpUay1IaUZ1Y3FrRWUwQlQ2YThRQ2hGWnZhZ1NTWkJUcFF5bndmR2g2azh5OW50bi1kbUgtWnU4ZEpNMTNFMk50d2xpWHlmeXYxdGF2MHpUWFRVdzdNRENHY291bVpUUllyWG8",
+   "kind": "news",
+   "lang": "es",
+   "title": "Terremoto leve mag. 3.6 - 28 km al sur de Las Tablas, Los Santos, Panamá, Wednesday 9 Dec 2026 a las 13:37 (GMT -5)",
+   "source": "Volcano Discovery",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeEYxc3VocDJERXRNUTI5NUN1ZjY0T0huY2xIcThWUHZRTGtpSmNfT1ZhUmlBZzFiN0tySUpUay1IaUZ1Y3FrRWUwQlQ2YThRQ2hGWnZhZ1NTWkJUcFF5bndmR2g2azh5OW50bi1kbUgtWnU4ZEpNMTNFMk50d2xpWHlmeXYxdGF2MHpUWFRVdzdNRENHY291bVpUUllyWG8?oc=5",
+   "published_utc": "2026-12-09T07:47:37Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
+   "id": "gn:CBMi4wFBVV95cUxNaEZIclI5bXpEV1NjbDJYb01LZ3ozT2lUSXQ4M3VaUUQwWjB0VDc1Y1ZTWkhlR0dleHpOWjlOc0lNal9mY3c1aHM1R1dpVVRXUHN1Xzd5RU05NVVhYW1yaGpPTnQxZVEyaEc2NnBoZG0zSHZ3Z1dRbTRpWktDNWM3ak9LUzhVSzlSaWk1TlBmZlFhdVlPZmpyY2tqdXI2ajVTbTFhUFBlR1ZlVzBOM3dGOXdicWdzN3RNTm5WaTdCSWIwSGVPSDNKSVRTQU5vX0I5UjM0LWpMOEhDQzhvQTVJc1hnWQ",
+   "kind": "news",
+   "lang": "es",
+   "title": "Panamá entregó las primeras 10 casas a víctimas del terremoto de magnitud 7,5 a dos meses del sismo",
+   "source": "Radio Mitre",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaEZIclI5bXpEV1NjbDJYb01LZ3ozT2lUSXQ4M3VaUUQwWjB0VDc1Y1ZTWkhlR0dleHpOWjlOc0lNal9mY3c1aHM1R1dpVVRXUHN1Xzd5RU05NVVhYW1yaGpPTnQxZVEyaEc2NnBoZG0zSHZ3Z1dRbTRpWktDNWM3ak9LUzhVSzlSaWk1TlBmZlFhdVlPZmpyY2tqdXI2ajVTbTFhUFBlR1ZlVzBOM3dGOXdicWdzN3RNTm5WaTdCSWIwSGVPSDNKSVRTQU5vX0I5UjM0LWpMOEhDQzhvQTVJc1hnWQ?oc=5",
+   "published_utc": "2026-12-09T07:39:56Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
   {
    "id": "gn:CBMinwFBVV95cUxQRFkzb05NLUxIN1NMZzhNUV9HRDhlUXQ1MVpDMlN1VzJ2WUI5T01lOUNvVHBQV1RaNXp1bGhweGxrYTlSRU1tSDdpN3hybzZuVjVhdTRNeEtGN1IteWRuazg5S2JJVExxRmQ4ZWNqQ2dLQVdsOW9Ic2FOLUJVYm9TT1QtLWVSUDFLUkRVQjcyNGRDaGNQa0xlcDYwMzdYbnM",
    "kind": "news",
@@ -42,6 +342,16 @@
    "first_seen_utc": "2026-12-09T07:59:13Z"
   },
   {
+   "id": "gn:CBMiogFBVV95cUxObXJXMGllRFEyNjRFYUtiODRyNm5TR19FVlg1NkZDNmNnaTlSTGhHOTRkSHZxVDJHeVkxblAtUkdiRFRPazFlNk1QX3lFU2V5T3BfbG9hT1dVdWpYeWhGM042M3gxT0JuTlRRd0xWdFVyV012aXRHeENYTlhsMWI3Wk51bE5ielNvcm5Tc19md1ViUFlMeHo1cWJnSDlMRTVCdlHSAacBQVVfeXFMTzY0OTNfaEZTaWlZbmI2UkZzVFdyZWJTV1dvX3duSlhaaDRoQTlDa1gyN05mQ3hYQVQ0ZDM5VlFIWFlRQUtXaU44RVl3QTlsdEJWS3FsSXlvMzBjUDN1UjZ1emNFRGFRVEFXTlhHYUYyelR4Vjk0RExhdjc3ZENxY1ZqTVktN1c1M0pvWUJqdEdWajRZbHZnS3Z1Tnhad3RvMVdmbXk2Tm8",
+   "kind": "news",
+   "lang": "es",
+   "title": "Avanza entrega de casas a víctimas del terremoto",
+   "source": "El Siglo Panamá",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObXJXMGllRFEyNjRFYUtiODRyNm5TR19FVlg1NkZDNmNnaTlSTGhHOTRkSHZxVDJHeVkxblAtUkdiRFRPazFlNk1QX3lFU2V5T3BfbG9hT1dVdWpYeWhGM042M3gxT0JuTlRRd0xWdFVyV012aXRHeENYTlhsMWI3Wk51bE5ielNvcm5Tc19md1ViUFlMeHo1cWJnSDlMRTVCdlHSAacBQVVfeXFMTzY0OTNfaEZTaWlZbmI2UkZzVFdyZWJTV1dvX3duSlhaaDRoQTlDa1gyN05mQ3hYQVQ0ZDM5VlFIWFlRQUtXaU44RVl3QTlsdEJWS3FsSXlvMzBjUDN1UjZ1emNFRGFRVEFXTlhHYUYyelR4Vjk0RExhdjc3ZENxY1ZqTVktN1c1M0pvWUJqdEdWajRZbHZnS3Z1Tnhad3RvMVdmbXk2Tm8?oc=5",
+   "published_utc": "2026-12-09T05:00:00Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
    "id": "gn:CBMitAFBVV95cUxNMFI5SC1KdDloSl8teUVsemRWOVZLWUVKUndQUk9NQ2tYU29YZTFPNC13Rno3al92dXppT2RVejZvNUw3NFJYWHJ3YTgwMkw1eW1Nd3JaQ090Z3J4blJWZjRTNDhkOGppdGtsN1BqNUZlUnZFUXh3Z0VDSGpsSjhyU1I1VEJEWmNrWm4yOTJCdGdoTG92VWxCUmFYNzNwRk9XNF9ObHFsTjdzR2hrQ1BWZGVGM0Y",
    "kind": "news",
    "lang": "es",
@@ -50,6 +360,16 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMFI5SC1KdDloSl8teUVsemRWOVZLWUVKUndQUk9NQ2tYU29YZTFPNC13Rno3al92dXppT2RVejZvNUw3NFJYWHJ3YTgwMkw1eW1Nd3JaQ090Z3J4blJWZjRTNDhkOGppdGtsN1BqNUZlUnZFUXh3Z0VDSGpsSjhyU1I1VEJEWmNrWm4yOTJCdGdoTG92VWxCUmFYNzNwRk9XNF9ObHFsTjdzR2hrQ1BWZGVGM0Y?oc=5",
    "published_utc": "2026-12-09T04:45:42Z",
    "first_seen_utc": "2026-12-09T07:59:13Z"
+  },
+  {
+   "id": "gn:CBMingFBVV95cUxNallCa29FeGhVRGNhOHpIdThHYUFZb3VFak9BaUlxQjdNenEyenRBZktmblN3dmQwdUxJWDVHaWFiQ3VleDRyV1kwQVhpRDJicFdTVHpoXzRhcE8wVTlQZ1NBWU5tQ0NheF9oV3Z6RDBEbnJGenNkZWVRSDVwc0FHRWNZT3RjaFY1Ulo1QmxrbEdRRDRRTU5pSTJSQ2dmdw",
+   "kind": "news",
+   "lang": "en",
+   "title": "Light mag. 3.7 earthquake - 43 km southwest of Las Tablas, Provincia de Los Santos, Panama, on Tuesday, Dec 8, 2026, at 09:40 pm (GMT -5)",
+   "source": "Volcano Discovery",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNallCa29FeGhVRGNhOHpIdThHYUFZb3VFak9BaUlxQjdNenEyenRBZktmblN3dmQwdUxJWDVHaWFiQ3VleDRyV1kwQVhpRDJicFdTVHpoXzRhcE8wVTlQZ1NBWU5tQ0NheF9oV3Z6RDBEbnJGenNkZWVRSDVwc0FHRWNZT3RjaFY1Ulo1QmxrbEdRRDRRTU5pSTJSQ2dmdw?oc=5",
+   "published_utc": "2026-12-09T03:50:16Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
   },
   {
    "id": "gn:CBMingFBVV95cUxNYWlOLU13TUlUVm1CVEoyM19EMUZNZGlZSTd4UVMtN2hTMGQySEFfZDJ3VEpPTndqLWotY1RRWDR4dC1aN3B1V1FYcWc3VXVkSDJyT05MVDBQVE9pR0NWOWdFQWttMkxVVXBIWWF3RlhXWmtwRVBLNUtfaXhCeTUzNi0wVEZBVWpkQ3VrMVBkb09rZmRxWndGOVA4T2gwQQ",
@@ -90,6 +410,16 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUWRoTjdvakxzVGoxMlVwdWV6Z1JmVElsalJCZVF5YWdVS2I3VjU0TE5MN0NaWmZ6Q3VSU1pwdGhwQS1hSHpSSmg0cFFRWUpBamdZY0RIMUpHWmtxS21VV1pxMEhMcEZjSno3Mm0tLUtOZ3dUVExzbHVUc2F6bGV3eGxQTVhTLVZwUFU0cm90V1UxNUxU?oc=5",
    "published_utc": "2026-12-09T02:45:31Z",
    "first_seen_utc": "2026-12-09T07:59:13Z"
+  },
+  {
+   "id": "gn:CBMizwFBVV95cUxOZEZqQ3lQTFFJZGlWd2JlNV90YzhKRVhkTkZPMWJuQ1BTT0loUVFQTUx2UERheTZtNTg4eTB4RlhndkY1OTVFWTZ6V1ZicUEzWGtfbVNNemc4ZU5nOWJObEk3clJYOVpJSWpXNU81V0lUMkl5OWxjdkoweTlvdDBEblZsLXVSVVFVWk01MThNelVreTNva1k2czhHVlNSUWhlYUZNWVo0M0lnYlhWeGdTeEFQOGdZMGJjcHJqSEhDeTJIeWNLc3NYS2FBMF9IOWM",
+   "kind": "news",
+   "lang": "es",
+   "title": "Terremoto moderado mag. 4.7 - 50 km al sur de Penonome, Provincia de Cocle, Panamá, Tuesday 8 Dec 2026 a las 21:20 (Hora Panama)",
+   "source": "Volcano Discovery",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZEZqQ3lQTFFJZGlWd2JlNV90YzhKRVhkTkZPMWJuQ1BTT0loUVFQTUx2UERheTZtNTg4eTB4RlhndkY1OTVFWTZ6V1ZicUEzWGtfbVNNemc4ZU5nOWJObEk3clJYOVpJSWpXNU81V0lUMkl5OWxjdkoweTlvdDBEblZsLXVSVVFVWk01MThNelVreTNva1k2czhHVlNSUWhlYUZNWVo0M0lnYlhWeGdTeEFQOGdZMGJjcHJqSEhDeTJIeWNLc3NYS2FBMF9IOWM?oc=5",
+   "published_utc": "2026-12-09T02:36:27Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
   },
   {
    "id": "gn:CBMizgFBVV95cUxOQmdfV3lDVG1Na3dBcjdfSGJmRGctTl8wRFBucl9aWFAyNkNYeEFseFpxWVQ5YzROMXhrMHRBeDRlZUVwUnJJS1Jla1pSOWxXQW5KTlFqVDJkdjdNcko5NXJEdUVndkZ5RVh1dXdTMTdMSU4zak5zWE9XWVlDU3VrM25tWUQxTVNPMDJQYU9MN3ZkekFRTThrU2MwbGJ0VjlSSEh4dTVobUFtLUlfMnphWHd1anF6dy0tbkxHcGxIWld6T3dSbzJLWGJVbEFUdw",
@@ -402,6 +732,16 @@
    "first_seen_utc": "2026-12-08T23:42:33Z"
   },
   {
+   "id": "gn:CBMitwFBVV95cUxPUFFMVUQtdHVGeS1zTHpfNHhtRnc1dGZ3Sm1FQnlrRkdURzNMclRBZzNXZldLZUhPTXFhaF82czJDUmZPOVVJcFJtQ2loNVlMSzlNMS1UemQ3NlNHUE1Da09LZEZtV3pyeGVHZHE5Q0N2WDJuVjdVTlZ0UlduR1ZrUjAtTWJINHlKbktSd193Q1JJTjdLWE8wMzRVZW5RQzNmdzljQ0s5WVEtdnFLQWFVNmxRemhMbkk",
+   "kind": "news",
+   "lang": "es",
+   "title": "¿Volverá Isla Cañas a recuperar su conexión natural tras el terremoto?",
+   "source": "Panamá América",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUFFMVUQtdHVGeS1zTHpfNHhtRnc1dGZ3Sm1FQnlrRkdURzNMclRBZzNXZldLZUhPTXFhaF82czJDUmZPOVVJcFJtQ2loNVlMSzlNMS1UemQ3NlNHUE1Da09LZEZtV3pyeGVHZHE5Q0N2WDJuVjdVTlZ0UlduR1ZrUjAtTWJINHlKbktSd193Q1JJTjdLWE8wMzRVZW5RQzNmdzljQ0s5WVEtdnFLQWFVNmxRemhMbkk?oc=5",
+   "published_utc": "2026-12-08T17:45:01Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
    "id": "gn:CBMiywFBVV95cUxQMTAtaklvNGl3c0xsZFlHdWUwOU1NTEZFZDhieWp2RUZ6ejQzbjlWNEhJbmFwVnNkWnNmQUF1QUR2aFNyYjBzQjdFT3F1emlpLU1XLW9id2h3YWY0MzQyLUZkbm5vaFB6V1V0Y1hEempjYkFhYTk5TFlWTEhaQ3ZlY2dyNm5Zdnd4RWxnbzFMWjF1aldTXzlLakxQSEUtTVhzOXhWWFdERTYySlZ2d1RZNzVjcHZfV3dsZ1JVMlpkWlpOZnVmWGM2dXZCTdIB0AFBVV95cUxQQWtlVGNhdnlEWDZYSWFOUExZWUVPclJLbi03a3l3TjlFMklZLVNEekdlVFR6M243eHBfNFBKV0pEU2FnTGtjaGQyT1V0WTkxTm5ueU9LSGNsZmVZWWtRc19iRldaSXdUWnlXS2JwZG5IR3VSc2pBODhUM2N2YzVrN1J5R3pvd01Nd3BFbnBhdndPVTFWRFNURTBZdURmMnpucFZKaFBNTmkyb1FGNXFKNVlnS3AxY0EyTXIwVFByZzhQMFB4cGYtaWV5cUNodW1H",
    "kind": "news",
    "lang": "es",
@@ -420,6 +760,16 @@
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTE5DdUh4UjAxYTNEQUJ2TElzZ0hjekxoQUtzallhVEc2MnM2MnlUTFFEaWo4dmdRRDRxa2x5VXZIZWhGaDU0V3lXN2hmM3htbkNCTWJ0eHJBRkM2OFY5SEhQXzFuRU5lS1VEbHBGOWJNWVVIZ3BOOEhCZXlTUE9tUmUzeExOSFkyRzZneHVneElGOGpXa05tTVh3eVVUbUFYakhqMWQwSTZ2S3l6MTJ1R2Q0VkJ5d2ZQYmdZbjVIWGd4VHotMC11aHNPRmNRSV9zZTBTX1ozTzZtQm4ydWc?oc=5",
    "published_utc": "2026-12-08T13:00:45Z",
    "first_seen_utc": "2026-12-08T23:42:33Z"
+  },
+  {
+   "id": "gn:CBMiswFBVV95cUxPNm1fSzdwRlRxSktFc1JCYzVmTDBrbFpGT0oySjctVUd2VTMzeUNxZEpPRC1NNmRMdno5YzNXUXdqX1BXUGVLWDUyQkxmMDNwLXBZODJfLWt0Tmx6RHIwYzRtVXhBSkk0azdtcVJfVnd3TG50Zk9ZbXNVNlc0aFA3dFVSZEJPZHVqckw1ZFdOd1lJczd2MERxT05ZeUZWTzBoWVN6dnhsUjEta1NUelN6VVdGOA",
+   "kind": "news",
+   "lang": "es",
+   "title": "Sin templo, pero con fe: Penonomé celebra a la Inmaculada Concepción pese a los daños del terremoto",
+   "source": "TVN Panamá",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNm1fSzdwRlRxSktFc1JCYzVmTDBrbFpGT0oySjctVUd2VTMzeUNxZEpPRC1NNmRMdno5YzNXUXdqX1BXUGVLWDUyQkxmMDNwLXBZODJfLWt0Tmx6RHIwYzRtVXhBSkk0azdtcVJfVnd3TG50Zk9ZbXNVNlc0aFA3dFVSZEJPZHVqckw1ZFdOd1lJczd2MERxT05ZeUZWTzBoWVN6dnhsUjEta1NUelN6VVdGOA?oc=5",
+   "published_utc": "2026-12-08T12:37:36Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
   },
   {
    "id": "gn:CBMiowFBVV95cUxPdFFMU3QwMkFjVnhRa3JQcHgwc1NvRTFoN3JUNkdKVktLYXp0UUhaZVNtZnhUT21jZnlJbFlHUWdHU29qeW1FWUlyWktPMTNJVkxYUUpjb2hTc0dMYTdIZjBiLUlTZkVSWEpfX2xFRnF2eTMxcXdQOXZYc2RvX2E2dDg2akFjY3JaTEMxQVhESUpDTDhUWjE5eHZNVUtNQlM3MS1Z",
@@ -532,6 +882,16 @@
    "first_seen_utc": "2026-12-08T23:42:33Z"
   },
   {
+   "id": "gn:CBMi6wFBVV95cUxNS1J1R3ZEajNWVHBfRkRncXVxSEJSLXp5c00xX1lxWEdzX0FRTkV4QUdjZFJwcmxrNGxyTi1iUTREV3JzQngwQjROMUlyS1U3aTRiSTNDVFpsNGtDY1lrSEk3eU5mS3pCVWJLOVExTU1JdFNiZ3MwR2VyTDZZNDJvbXdZV3JJZld4Zkk5Ymp2Tjk0TTEyOWY4eTMyb3lRRHI1ZmVqb3o3azRuZWxKYlE3aDF5NnBkdGt3MHp1aUxqbUJCTXV0UXFMM2JiaGdJZnljdURUVk9PbWI4bEdnMC1naEhNNjluMFpILUI0",
+   "kind": "news",
+   "lang": "es",
+   "title": "Sismos cerca de Guanabanito, Provincia de Chiriquí, Panamá: últimas 2 horas",
+   "source": "Volcano Discovery",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNS1J1R3ZEajNWVHBfRkRncXVxSEJSLXp5c00xX1lxWEdzX0FRTkV4QUdjZFJwcmxrNGxyTi1iUTREV3JzQngwQjROMUlyS1U3aTRiSTNDVFpsNGtDY1lrSEk3eU5mS3pCVWJLOVExTU1JdFNiZ3MwR2VyTDZZNDJvbXdZV3JJZld4Zkk5Ymp2Tjk0TTEyOWY4eTMyb3lRRHI1ZmVqb3o3azRuZWxKYlE3aDF5NnBkdGt3MHp1aUxqbUJCTXV0UXFMM2JiaGdJZnljdURUVk9PbWI4bEdnMC1naEhNNjluMFpILUI0?oc=5",
+   "published_utc": "2026-12-08T02:52:03Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
+  },
+  {
    "id": "gn:CBMixAFBVV95cUxOR1JGTjdSX1FwV2hSOXczTkR2c3RzVm9TRnBxYndsRXZIY0JINjAtS3ByLVNTV0I1bE00c0tfVERWRzZxRkY4ZnJwSjNpUFpKQmFWeGRWWGNqSTNkU1dqV1NwdUN5N0NKSkduQlhyM2RCQXc3d3V3aXNSZmpFejQ2djBmTkJnWEZyWFZZcUNWbTBIcGluRnBac2hWanEtVVQwaEhZbDZzYmgxN0V2NTVuZWhrM0xlaTBwUHlqMlFSdlg1dkNQ",
    "kind": "news",
    "lang": "es",
@@ -620,6 +980,16 @@
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT2NaNEF2MDF0Q2hpaU9jQnNnVDhicHdYYmZ4WXhpYTUtemRCdXVreGdScngyWnBUQ0RydXpCd2p1QWgyZXVJYlNpd05OcER2b2ppZ1ZzNFY3WWt1dnA3TDFuTUc3Wm5RelB3R0cweVR2QTA0MXVMc25TbktaejBzR2ZaWWJKS0pZNWJzMDJiZjJZb3RnRG1ROGpKd3pKNmFOeWhVeDFoQ3ptdGtYVkVZYy1OWnpIeHU1cnpPa2pOOU5aYzBURmg2bFNGTzlib29MUURjT2NKckgyRTRBT1dHelRDOFM0dWJfWnlqZTBn?oc=5",
    "published_utc": "2026-12-07T23:48:15Z",
    "first_seen_utc": "2026-12-08T12:22:52Z"
+  },
+  {
+   "id": "gn:CBMiqAFBVV95cUxOd0x6RW45eWhWRHo0M0g1TWJIM2N5RWg2cDZlelBhYjFzOVJyTEpfRU5mU211MXJZaDl6V201SDQtMFMtY3c2eWZTbmxFLTdrWU1EYVp2WWtncnk0TzRkdGZ4aEg0Z3BYZmRuVG43ZDNORkVBV20xVDJXOHdnWmpyRlUwMWVSUG42cTRuU3d5cm5JVk14SUZJQjROM1VTT3FzRWRibThZT3A",
+   "kind": "news",
+   "lang": "es",
+   "title": "Informe de terremotos en todo el mundo por lunes, 7 de diciembre de 2026",
+   "source": "Volcano Discovery",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd0x6RW45eWhWRHo0M0g1TWJIM2N5RWg2cDZlelBhYjFzOVJyTEpfRU5mU211MXJZaDl6V201SDQtMFMtY3c2eWZTbmxFLTdrWU1EYVp2WWtncnk0TzRkdGZ4aEg0Z3BYZmRuVG43ZDNORkVBV20xVDJXOHdnWmpyRlUwMWVSUG42cTRuU3d5cm5JVk14SUZJQjROM1VTT3FzRWRibThZT3A?oc=5",
+   "published_utc": "2026-12-07T23:24:00Z",
+   "first_seen_utc": "2026-12-09T23:20:29Z"
   },
   {
    "id": "gn:CBMivAFBVV95cUxQYmRIeGdyd29RaWZUV3VTWHU0TUhJb0wzeTc1ejZkYkJmQ3lSQW95aGdUZ1BJa1k2blI2R2trMkNlSHE3dGhpeVUzbE50bjZBb09Yb2Y1WjlzeTl2eXVYVDN6VGJ3YzllSjRDa0FWNmppSThRcVBKc2dGazFLblZWT3FqZUZyb0N6NmtmR3Z0YzNUNHplS09LMFpNR1JuMGpFdUZjRE4zLTNxZTdRX0pSNy1vUm5HNTU2QjBCcdIBwgFBVV95cUxQTFYxQkNlVUZnWVVaSVo0eUFCMmJZWGRWUE41dXFuWXNRdGpvdVlWbU5PRXBWYUswQ0dTdkJFdUVRMTJkNzVMQTZhRHJwbkNuc2RzNEowSWI0bGFIQWhHUEpMNzZPc3BzZWdyYkJROFFfT2N5Ulh4T2JLZUhNSWI4cUdDVmlCUVQ4c1BrUVRpQ1BRb2dSRDF4NzdMckNjTU8xck9Nclp6QVRJcEF3VkppWmdLSGFlT2JGQmhOX04tMS1OQQ",
@@ -5630,376 +6000,6 @@
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPajNObUNrNWZfeVkwcEhsYW9jdzR5eEpUVWVZY2JRTTFuNzY2eGd1UF9PRXB5cGg3bGF3ellXUzhYOExtTWxwU3ZENUJJVlZ2Mi15Y2pCV2ZnU21Jd1Q2Nm5BVWswMUJvMUtkazlvR2ZTTUJOVmxua0ROeU5EZ19uU2ZULVJCbmxKM0x0eXRoN2hEWm53eG1XdlloWFJjNmVPdDJDOQ?oc=5",
    "published_utc": "2026-12-01T21:07:28Z",
    "first_seen_utc": "2026-12-02T11:05:38Z"
-  },
-  {
-   "id": "gn:CBMingFBVV95cUxPWkpCaWI5bW83VF9pZWxCclIwTTZlVXplN1lYU1MtUFdlbU9yaDNZaGNSOThnRTdzZ0lzRDZUdkUyNFRSU3RmTTFkUmp4NHpPZWZxX2hIaTMtTmZhMlBlLTdHbW50cUVGRGVGX3l1NUVWMmZxZ2EzcklhVXEwZS1UOTQwelp6eVU4RThmcXlmNW1rV2gzTXRlWTNNTjlzUQ",
-   "kind": "news",
-   "lang": "en",
-   "title": "Light mag. 3.2 earthquake - 50 km southwest of Chitre, Provincia de Herrera, Panama, on Tuesday, Dec 1, 2026, at 02:22 pm (GMT -5)",
-   "source": "Volcano Discovery",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWkpCaWI5bW83VF9pZWxCclIwTTZlVXplN1lYU1MtUFdlbU9yaDNZaGNSOThnRTdzZ0lzRDZUdkUyNFRSU3RmTTFkUmp4NHpPZWZxX2hIaTMtTmZhMlBlLTdHbW50cUVGRGVGX3l1NUVWMmZxZ2EzcklhVXEwZS1UOTQwelp6eVU4RThmcXlmNW1rV2gzTXRlWTNNTjlzUQ?oc=5",
-   "published_utc": "2026-12-01T20:06:43Z",
-   "first_seen_utc": "2026-12-02T11:05:38Z"
-  },
-  {
-   "id": "gn:CBMitwFBVV95cUxNQXplMjdSeFl2eUd4VWJKaGp1UklTQnh3dEtIaENCUE16ejE4Z2tvd0JBXzNVdzF4Mnk5RkZDanBvNUJ3WFNxS19WMGI4aWptazhoaUVfR0REbWxoZ3NWTndELU0xZEowb1Q5QmtBVmdYWGtCSHN1aEI1SW82WjZHYXpmdWVhRkN2bGEtQm5LREtMZFpXWTRENU1aMGQxWlZ1RHZfSFdhUklLbWExdXZUN25MQ3JsUnfSAbwBQVVfeXFMTVNkak9ZVk9KZVZkekJZRjhaWU9LOFJNTUpHTDRJSkE4NXFSM1VuRFFIZlBxZl9Td2V6Q0dmSlJhQnNuYXBJZldPLV83b2xRR1pFU0Ita3pWN0pVTnk1YWlQZDZkN1JvdF9VR215QXNYRlZpRVBEeHR5cTYyaEY2WkFqaDg0enBWWVc0Z0lsaWd0TTdPYXpjR3ExSmlkNWFZSUhHNjlERlNKQW9zbHVPYnIzZ2U1VFRKSEdjUng",
-   "kind": "news",
-   "lang": "es",
-   "title": "Templos afectados por sismo en Veraguas tardarán hasta dos años en volver",
-   "source": "CRÍTICA",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQXplMjdSeFl2eUd4VWJKaGp1UklTQnh3dEtIaENCUE16ejE4Z2tvd0JBXzNVdzF4Mnk5RkZDanBvNUJ3WFNxS19WMGI4aWptazhoaUVfR0REbWxoZ3NWTndELU0xZEowb1Q5QmtBVmdYWGtCSHN1aEI1SW82WjZHYXpmdWVhRkN2bGEtQm5LREtMZFpXWTRENU1aMGQxWlZ1RHZfSFdhUklLbWExdXZUN25MQ3JsUnfSAbwBQVVfeXFMTVNkak9ZVk9KZVZkekJZRjhaWU9LOFJNTUpHTDRJSkE4NXFSM1VuRFFIZlBxZl9Td2V6Q0dmSlJhQnNuYXBJZldPLV83b2xRR1pFU0Ita3pWN0pVTnk1YWlQZDZkN1JvdF9VR215QXNYRlZpRVBEeHR5cTYyaEY2WkFqaDg0enBWWVc0Z0lsaWd0TTdPYXpjR3ExSmlkNWFZSUhHNjlERlNKQW9zbHVPYnIzZ2U1VFRKSEdjUng?oc=5",
-   "published_utc": "2026-12-01T19:39:56Z",
-   "first_seen_utc": "2026-12-02T11:05:38Z"
-  },
-  {
-   "id": "gn:CBMi1gFBVV95cUxNYXh1REpGVktsOXBJQ2pnU2xtRndTSkdWcGNUNG90c01vMFZrc0tqRlRFeDBhX0dUeWI5NWV5VU5fUXN3Y0ZDaVAxMWdDQ1M2MThKNXpxN0dub3RXOVBJbHB6RTdBTGJWRUhoNHl1eDR4dTAyTnBHaGlwSkRVV0NGV05KYUFxUDZIc3lYV3N3dF95cllBcnN4QWtTWGRyVkRlakJPX19oMkVYa0oxTUFsM0I1R1RoTUdLOFhqYlAwOTJPNG1PVHRta1FEa3VYWmJ6Yll3YXFn0gHbAUFVX3lxTFBtOFk4OW1ZaFRObHBpNlVvYXYwOXFTYjAzbzVHSEJ6d1NXNlduVTRFQ0RoT25uUjNJczcxbnp2QlQyWnFPWUd5aUFuN1E1YUVTRUFlQlNnMG1Xc0JOczVXMjVKSWJTSGhveUJJdklSdHpENUZLV1d4VFVkTTMyVzEwVTZxcld0TzltcHFodVhmMHkxalFSanJPUU4xZlFGQ2NTYWtUWmNDMTRFMEUybFdLNi1oSzViZ1JEQ3hxT25zVGc3RGc3UmxOb29XdjZ1SWdkUVlpVUlVWE9Jcw",
-   "kind": "news",
-   "lang": "es",
-   "title": "Panamá y Reino Unido firman acuerdo para reconstruir escuelas afectadas por el terremoto del 9 de octubre",
-   "source": "Telemetro",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYXh1REpGVktsOXBJQ2pnU2xtRndTSkdWcGNUNG90c01vMFZrc0tqRlRFeDBhX0dUeWI5NWV5VU5fUXN3Y0ZDaVAxMWdDQ1M2MThKNXpxN0dub3RXOVBJbHB6RTdBTGJWRUhoNHl1eDR4dTAyTnBHaGlwSkRVV0NGV05KYUFxUDZIc3lYV3N3dF95cllBcnN4QWtTWGRyVkRlakJPX19oMkVYa0oxTUFsM0I1R1RoTUdLOFhqYlAwOTJPNG1PVHRta1FEa3VYWmJ6Yll3YXFn0gHbAUFVX3lxTFBtOFk4OW1ZaFRObHBpNlVvYXYwOXFTYjAzbzVHSEJ6d1NXNlduVTRFQ0RoT25uUjNJczcxbnp2QlQyWnFPWUd5aUFuN1E1YUVTRUFlQlNnMG1Xc0JOczVXMjVKSWJTSGhveUJJdklSdHpENUZLV1d4VFVkTTMyVzEwVTZxcld0TzltcHFodVhmMHkxalFSanJPUU4xZlFGQ2NTYWtUWmNDMTRFMEUybFdLNi1oSzViZ1JEQ3hxT25zVGc3RGc3UmxOb29XdjZ1SWdkUVlpVUlVWE9Jcw?oc=5",
-   "published_utc": "2026-12-01T19:36:00Z",
-   "first_seen_utc": "2026-12-02T11:05:38Z"
-  },
-  {
-   "id": "gn:CBMirAFBVV95cUxOcWRqM3QyakNDSnE5TWZKdE5pUjE5VFM4Z3VRWWpaelhaa1pwVENJWTMyQmdReFFZTkw4cHZBNDlYZFh5ZzVIN0RsdGpUdW5tZmV6emsxOGk2dTAxeGV4ejFiYk5PVG05andFc2FUWkU3RGYtRGIyYWQ2SWFQQzJYZF9IMzBSZ3ZkdmpaVXVGd0JIQ0hFbHVFNEdLbHpBQlNhSUZ4ekpnMjZEVTZQ",
-   "kind": "news",
-   "lang": "es",
-   "title": "Santeños reciben 14 nuevas viviendas en La Colorada tras afectaciones por sismo",
-   "source": "El Digital Panamá",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcWRqM3QyakNDSnE5TWZKdE5pUjE5VFM4Z3VRWWpaelhaa1pwVENJWTMyQmdReFFZTkw4cHZBNDlYZFh5ZzVIN0RsdGpUdW5tZmV6emsxOGk2dTAxeGV4ejFiYk5PVG05andFc2FUWkU3RGYtRGIyYWQ2SWFQQzJYZF9IMzBSZ3ZkdmpaVXVGd0JIQ0hFbHVFNEdLbHpBQlNhSUZ4ekpnMjZEVTZQ?oc=5",
-   "published_utc": "2026-12-01T19:06:00Z",
-   "first_seen_utc": "2026-12-02T11:05:38Z"
-  },
-  {
-   "id": "gn:CBMiwgFBVV95cUxPelEya2JNTkYxcGQzSjJmRmowcUxrZ1R3VkpFVVB2TVl0R3k2WmNMWmV1b2loOTNoTEg3b2lOSURrcDBveWd5TWJpOGpDQ0hfakNkbk9mQXd4bHp5RUhpUXlqM0sxSDRnczJaMUdUZE16M0tJcWpONldFc0pNbmJyVUZYMk5MYmZZcXlqMHFwZ0MzdWJ0ZVBFa1o4a1AtdDBCZTQzVl9jVnBJNGozOWJvRTRkYXZPenlVekRPcW10VndSQdIBxwFBVV95cUxQOThad0FWSFFqa2JDNUdKZDc5T25CN2VZRU5DaFVBZHdNRUxFSFI4b3NyS1lTT24wMzRhY1hIbTVfc196ODQwQWk1azV2cklJdWtvWVdhaER6UnlYdGRJWHRoaWMtRTd3M2w5NUw1MlI3dFpqaElXT1phdHlPUzcteVZGVkNELXdvZGlUWmNNS0J2bVVMSHAyRjdtTDRjc3Rjb201OTRQZHZKcERXZ0h0dzFVckJpWGxlSjlfZUdwNDFMV19HTTc4",
-   "kind": "news",
-   "lang": "es",
-   "title": "Comunidades afectadas por el terremoto recibirán jornadas de esterilización para mascotas ¿Cuándo serán?",
-   "source": "Tvn Panamá",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelEya2JNTkYxcGQzSjJmRmowcUxrZ1R3VkpFVVB2TVl0R3k2WmNMWmV1b2loOTNoTEg3b2lOSURrcDBveWd5TWJpOGpDQ0hfakNkbk9mQXd4bHp5RUhpUXlqM0sxSDRnczJaMUdUZE16M0tJcWpONldFc0pNbmJyVUZYMk5MYmZZcXlqMHFwZ0MzdWJ0ZVBFa1o4a1AtdDBCZTQzVl9jVnBJNGozOWJvRTRkYXZPenlVekRPcW10VndSQdIBxwFBVV95cUxQOThad0FWSFFqa2JDNUdKZDc5T25CN2VZRU5DaFVBZHdNRUxFSFI4b3NyS1lTT24wMzRhY1hIbTVfc196ODQwQWk1azV2cklJdWtvWVdhaER6UnlYdGRJWHRoaWMtRTd3M2w5NUw1MlI3dFpqaElXT1phdHlPUzcteVZGVkNELXdvZGlUWmNNS0J2bVVMSHAyRjdtTDRjc3Rjb201OTRQZHZKcERXZ0h0dzFVckJpWGxlSjlfZUdwNDFMV19HTTc4?oc=5",
-   "published_utc": "2026-12-01T18:40:24Z",
-   "first_seen_utc": "2026-12-02T11:05:38Z"
-  },
-  {
-   "id": "gn:CBMimgFBVV95cUxQQ0NFWDlNbnQ5cVdTNHVUYWlVTXpGRy1PSlkxVy1aODFuN3ZFZ3d5aUQ3Um16OGJ0eWM0Vm1wX0lNVWRmVFhHamlVVDFXTF9XZkxmSFQ0Z1A0TmdMSUNUY3Vka3NRUWdiSXNPRzM5RjZYTmVDWTl0N25FRVY4VFQwLUpXX0N3Yzg5SjJpU1liZW5Sem5qMmRleE9n0gGfAUFVX3lxTE9yWU5sOEctcDdYS1hhZkV4S1haTDVuMWp3RGhsNW56WjRKUVNZMGhFNGI2UEFvS3dCQWpIa3pVek9zSmZjTlpMeTBSX1dhOTJSa3QtbW1WVk9HV0hPWlFPTWxRZHFDTTlraHRyLVZMWWxRSnRLVC1jWVAyQjdvZElzUWoxZWRCalNaaXY0clZ5ZjhnRGhzdDhubl9fWHpmZw",
-   "kind": "news",
-   "lang": "es",
-   "title": "Escuelas afectadas por el terremoto | Reino Unido plantea modelos de construcción de Perú y Jamaica",
-   "source": "Tvn Panamá",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ0NFWDlNbnQ5cVdTNHVUYWlVTXpGRy1PSlkxVy1aODFuN3ZFZ3d5aUQ3Um16OGJ0eWM0Vm1wX0lNVWRmVFhHamlVVDFXTF9XZkxmSFQ0Z1A0TmdMSUNUY3Vka3NRUWdiSXNPRzM5RjZYTmVDWTl0N25FRVY4VFQwLUpXX0N3Yzg5SjJpU1liZW5Sem5qMmRleE9n0gGfAUFVX3lxTE9yWU5sOEctcDdYS1hhZkV4S1haTDVuMWp3RGhsNW56WjRKUVNZMGhFNGI2UEFvS3dCQWpIa3pVek9zSmZjTlpMeTBSX1dhOTJSa3QtbW1WVk9HV0hPWlFPTWxRZHFDTTlraHRyLVZMWWxRSnRLVC1jWVAyQjdvZElzUWoxZWRCalNaaXY0clZ5ZjhnRGhzdDhubl9fWHpmZw?oc=5",
-   "published_utc": "2026-12-01T17:35:01Z",
-   "first_seen_utc": "2026-12-02T11:05:38Z"
-  },
-  {
-   "id": "gn:CBMivwFBVV95cUxORGNEbDQ4blVUbHB5U3pmZ2wweVNmemJfd1dwd3oyQjFwd3Ixb2t4ZFg5RTBsaXVDZzNUbGplbDdDUTJYdks5dTdxNDBWT29FMXZrbTNOR05DdVN2WEdXbHFxS2lWeERHYlgyblU1c0NCMklpUUVGcE1MSk50bURsLWJDaWloeU1PQ3dQOUpZY1dKV3B1UHQyTVE0MGFVY3RVbnhCU0dmeDN1elJhT2tDMXBTQnFmUGdKemRzMGZJb9IBxAFBVV95cUxOZjh5M2wzbVJUTU5JUUt4OFVxa09ONndwTXd0SFM5X3J1M3pYLXo3LUVPN0Nwcnp4ZHkyLXZyOW1nNDR0WGtHRlhtcmZQQmp6d3dYd2FwOHFtenVtNGstRjYyUVpvU2ZhN0JUMjQ5UE1PMElreno1SVBwdDYyTVRhOVpJc0JYSld3NkVIc29XMTFiRmczVER6YWc5VmNKek1oTGtxMGdUeklZbG1LZnZTOVI4aG40WkFhTmpZWUlkdmttYVhj",
-   "kind": "news",
-   "lang": "es",
-   "title": "Escuelas afectadas por el terremoto serán prioridad en acuerdo entre Panamá y Reino Unido",
-   "source": "Telemetro",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORGNEbDQ4blVUbHB5U3pmZ2wweVNmemJfd1dwd3oyQjFwd3Ixb2t4ZFg5RTBsaXVDZzNUbGplbDdDUTJYdks5dTdxNDBWT29FMXZrbTNOR05DdVN2WEdXbHFxS2lWeERHYlgyblU1c0NCMklpUUVGcE1MSk50bURsLWJDaWloeU1PQ3dQOUpZY1dKV3B1UHQyTVE0MGFVY3RVbnhCU0dmeDN1elJhT2tDMXBTQnFmUGdKemRzMGZJb9IBxAFBVV95cUxOZjh5M2wzbVJUTU5JUUt4OFVxa09ONndwTXd0SFM5X3J1M3pYLXo3LUVPN0Nwcnp4ZHkyLXZyOW1nNDR0WGtHRlhtcmZQQmp6d3dYd2FwOHFtenVtNGstRjYyUVpvU2ZhN0JUMjQ5UE1PMElreno1SVBwdDYyTVRhOVpJc0JYSld3NkVIc29XMTFiRmczVER6YWc5VmNKek1oTGtxMGdUeklZbG1LZnZTOVI4aG40WkFhTmpZWUlkdmttYVhj?oc=5",
-   "published_utc": "2026-12-01T14:03:00Z",
-   "first_seen_utc": "2026-12-02T11:05:38Z"
-  },
-  {
-   "id": "gn:CBMikwFBVV95cUxNLTlhOGVqdWVYZXkteXNCS0NlZUpSNjdrU3VOSVNQWGEtZ1ZOZTQtYXhFYkxvYUQxdlNkb3Z6Ty1xZ1A0VmJmSHUzaktGYTNwUzA0cjNna2FjcVF6WThsZ3VQZ000ejR6VjFWblNZcXh0d0k1dzN3NVFsOW1iZS1JZzg1MHRLNXl0UUZ5clE1QktTeU0",
-   "kind": "news",
-   "lang": "en",
-   "title": "M4.0 earthquake strikes near Las Tablas, Panama",
-   "source": "cedarnews.net",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLTlhOGVqdWVYZXkteXNCS0NlZUpSNjdrU3VOSVNQWGEtZ1ZOZTQtYXhFYkxvYUQxdlNkb3Z6Ty1xZ1A0VmJmSHUzaktGYTNwUzA0cjNna2FjcVF6WThsZ3VQZ000ejR6VjFWblNZcXh0d0k1dzN3NVFsOW1iZS1JZzg1MHRLNXl0UUZ5clE1QktTeU0?oc=5",
-   "published_utc": "2026-12-01T11:05:33Z",
-   "first_seen_utc": "2026-12-01T12:15:21Z"
-  },
-  {
-   "id": "gn:CBMilwFBVV95cUxPWmN3czh1Y1prUmJpNGs1Yms2blJKVEFWZDR1UVVmRzdsYkdHWlluTVlwVGdwM0Iwcy1EUHhocHluVDNWd19XZjQtSHdOT0RXa05HNWFSVjI3clhCOTl2Z2RWLTdxY19jTWZjV0QyeWYwSlBMWnN6TkRsSjJHMXZORU5YUTdXUGVzSUNIVXBYbmVmeEhiRHVF",
-   "kind": "news",
-   "lang": "es",
-   "title": "Sismo de magnitud 4,0 cerca de Las Tablas, Panamá",
-   "source": "cedarnews.net",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWmN3czh1Y1prUmJpNGs1Yms2blJKVEFWZDR1UVVmRzdsYkdHWlluTVlwVGdwM0Iwcy1EUHhocHluVDNWd19XZjQtSHdOT0RXa05HNWFSVjI3clhCOTl2Z2RWLTdxY19jTWZjV0QyeWYwSlBMWnN6TkRsSjJHMXZORU5YUTdXUGVzSUNIVXBYbmVmeEhiRHVF?oc=5",
-   "published_utc": "2026-12-01T11:05:32Z",
-   "first_seen_utc": "2026-12-01T12:15:21Z"
-  },
-  {
-   "id": "gn:CBMingFBVV95cUxPaGdtSTV4NVNaa1R2ako3eUljTVJNVFdQVFNlOVFDd29WcFYxM0pXQWdwLVN6X1VuT3FqVUVOTXE0OFpqWE12eE00ek9UUnUtenphZExGa1FnaWdmd080dW1JMHNOTFJORWxNZENHajR5WWJIeVdTWk1LbEM0Z3prM2phWmZlM1FIV2VwVDJzQ3dHSHNKQVd0emU5WmNidw",
-   "kind": "news",
-   "lang": "en",
-   "title": "Moderate mag. 4.0 earthquake - Provincia de Los Santos, 78 km southeast of Santiago, Panama, on Tuesday, Dec 1, 2026, at 05:57 am (GMT -5)",
-   "source": "Volcano Discovery",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaGdtSTV4NVNaa1R2ako3eUljTVJNVFdQVFNlOVFDd29WcFYxM0pXQWdwLVN6X1VuT3FqVUVOTXE0OFpqWE12eE00ek9UUnUtenphZExGa1FnaWdmd080dW1JMHNOTFJORWxNZENHajR5WWJIeVdTWk1LbEM0Z3prM2phWmZlM1FIV2VwVDJzQ3dHSHNKQVd0emU5WmNidw?oc=5",
-   "published_utc": "2026-12-01T11:03:40Z",
-   "first_seen_utc": "2026-12-01T12:15:21Z"
-  },
-  {
-   "id": "gn:CBMingFBVV95cUxOQVFWeHNScTY5X01fX0pmUEsxZmpZN2cxcnZQMDlsaWFlZDVqV3FwV29qbTRyQnVGX0h1czM0Z21LLUp0dGRkWmctcXp2UjM2QVR2OGxTeTB0bzIyakVPb3JkbTNza1VMbmNHSG1lUmNpUkZjblg5MC1vTm9hWnV4cTJjRUVGWXFVdUtlemlpcGlaXzlmazQ0YXlTS2ZGZw",
-   "kind": "news",
-   "lang": "en",
-   "title": "Light mag. 3.6 earthquake - 44 km southwest of Las Tablas, Provincia de Los Santos, Panama, on Tuesday, Dec 1, 2026, at 05:08 am (GMT -5)",
-   "source": "Volcano Discovery",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQVFWeHNScTY5X01fX0pmUEsxZmpZN2cxcnZQMDlsaWFlZDVqV3FwV29qbTRyQnVGX0h1czM0Z21LLUp0dGRkWmctcXp2UjM2QVR2OGxTeTB0bzIyakVPb3JkbTNza1VMbmNHSG1lUmNpUkZjblg5MC1vTm9hWnV4cTJjRUVGWXFVdUtlemlpcGlaXzlmazQ0YXlTS2ZGZw?oc=5",
-   "published_utc": "2026-12-01T10:59:47Z",
-   "first_seen_utc": "2026-12-01T12:15:21Z"
-  },
-  {
-   "id": "gn:CBMikwFBVV95cUxOcjZhcE9uN1gwa1JJb1F1Um91Sl80aDNPeTAzYlhuNmstai1MRENUSWZ4WklRNGxLTDhEblBCWWVhQkVvUktQTzZtaGRyUEtoeUt2aVBFc1ZtLUJwRGZUYzhiMUN0R2lDYWdLdGx1QWJONmxYVk5jRHJORC1ZYTI5dm5rNHJmSVA0ZVNLWnpkRFVfVUU",
-   "kind": "news",
-   "lang": "en",
-   "title": "M3.6 earthquake strikes near Las Tablas, Panama",
-   "source": "cedarnews.net",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcjZhcE9uN1gwa1JJb1F1Um91Sl80aDNPeTAzYlhuNmstai1MRENUSWZ4WklRNGxLTDhEblBCWWVhQkVvUktQTzZtaGRyUEtoeUt2aVBFc1ZtLUJwRGZUYzhiMUN0R2lDYWdLdGx1QWJONmxYVk5jRHJORC1ZYTI5dm5rNHJmSVA0ZVNLWnpkRFVfVUU?oc=5",
-   "published_utc": "2026-12-01T10:20:35Z",
-   "first_seen_utc": "2026-12-01T12:15:21Z"
-  },
-  {
-   "id": "gn:CBMilwFBVV95cUxQQ3dzbGp6ODlqR09PTWZ2Tm10N01UU0Q2bGNJclNxTG9NTVg2cDR2RU9odUFjTjZzc1Y2cXZGMDhUbTB1OVpZWGcxY1RmS1c4VWdlUjVTS1hjRU0tR3hWelVtNWFzQ0VuZUxxdUxXaDNBbjNvNkZhbEpYaWR6VGdudWgyM0d0YV9yc29URUF1N20xa3pZMUZZ",
-   "kind": "news",
-   "lang": "es",
-   "title": "Sismo de magnitud 3,6 cerca de Las Tablas, Panamá",
-   "source": "cedarnews.net",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ3dzbGp6ODlqR09PTWZ2Tm10N01UU0Q2bGNJclNxTG9NTVg2cDR2RU9odUFjTjZzc1Y2cXZGMDhUbTB1OVpZWGcxY1RmS1c4VWdlUjVTS1hjRU0tR3hWelVtNWFzQ0VuZUxxdUxXaDNBbjNvNkZhbEpYaWR6VGdudWgyM0d0YV9yc29URUF1N20xa3pZMUZZ?oc=5",
-   "published_utc": "2026-12-01T10:20:34Z",
-   "first_seen_utc": "2026-12-02T11:05:38Z"
-  },
-  {
-   "id": "gn:CBMinwFBVV95cUxNTkQ4T1dvQ2QwczMyZ3AxZlVQQ0E0WS1iWUNlUW1XR3dOcFk2dEt5OUJVTU9FanY4dWxIVlFZTGlCa3dWSWpLSno0Y0xib2FETkt0YkZST2R6aTJHaXB2ZGkwaTZKTUxwVldKd2Y2Z3NaMzVMOHI3dy1BcUFfeEJaSzFnQzdKamxQcWpJdjF3VG5OUFgyMFF2a25uTW9mSlE",
-   "kind": "news",
-   "lang": "es",
-   "title": "Terremoto leve mag. 3.6 - 44 km al suroeste de Las Tablas, Los Santos, Panamá, Tuesday 1 Dec 2026 a las 05:08 (GMT -5)",
-   "source": "Volcano Discovery",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTkQ4T1dvQ2QwczMyZ3AxZlVQQ0E0WS1iWUNlUW1XR3dOcFk2dEt5OUJVTU9FanY4dWxIVlFZTGlCa3dWSWpLSno0Y0xib2FETkt0YkZST2R6aTJHaXB2ZGkwaTZKTUxwVldKd2Y2Z3NaMzVMOHI3dy1BcUFfeEJaSzFnQzdKamxQcWpJdjF3VG5OUFgyMFF2a25uTW9mSlE?oc=5",
-   "published_utc": "2026-12-01T10:16:52Z",
-   "first_seen_utc": "2026-12-01T12:15:21Z"
-  },
-  {
-   "id": "gn:CBMirwFBVV95cUxOckt6YjJuVVVvcDRyaUFiaUV0UmNHQTFNaXU4RndBdmlzUVgzUU9oT0hILXh6OWloN1RNYmlLYTVWREg2ekV1M0YyQ2JCWllnQ0d1b0NMZEo3MnJ4dFRncm4xUlBNdVFSSl9IYzAwU3VNb19HZTFLc21sR3l4QmIxaWxJeUxsYVpDQlc0WnlMZFZPX0pmWHgyNnQ0bG5Kck5PU1RaYk55Q0NnRmtrbksw",
-   "kind": "news",
-   "lang": "es",
-   "title": "Tras el sismo, ejecutarán más de 30 proyectos para la red vial",
-   "source": "www.metrolibre.com",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOckt6YjJuVVVvcDRyaUFiaUV0UmNHQTFNaXU4RndBdmlzUVgzUU9oT0hILXh6OWloN1RNYmlLYTVWREg2ekV1M0YyQ2JCWllnQ0d1b0NMZEo3MnJ4dFRncm4xUlBNdVFSSl9IYzAwU3VNb19HZTFLc21sR3l4QmIxaWxJeUxsYVpDQlc0WnlMZFZPX0pmWHgyNnQ0bG5Kck5PU1RaYk55Q0NnRmtrbksw?oc=5",
-   "published_utc": "2026-12-01T09:00:53Z",
-   "first_seen_utc": "2026-12-01T12:15:21Z"
-  },
-  {
-   "id": "gn:CBMingFBVV95cUxPazVrTl9XVm9uYnZMaU1LaXZJcGVGeUN5a1o1NUhPTnFhZGlfQzhUcjdZaFd5anV0NHp1LS1rejlXUHpOYkR6X2ItYkJsNUl3T0ZCRHk0VnlzMXE2WTZzajVocXFjSDR3MDI0WWItTVBVNlQ3T2haQXFVWUl2WnhINEJ1cVcxNXNSUUNiRTJ3a0Nxd0tqejVwejlFc25qUQ",
-   "kind": "news",
-   "lang": "en",
-   "title": "Weak mag. 2.7 earthquake - 36 km south of Ocu, Provincia de Herrera, Panama, on Tuesday, Dec 1, 2026, at 01:34 am (GMT -5)",
-   "source": "Volcano Discovery",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPazVrTl9XVm9uYnZMaU1LaXZJcGVGeUN5a1o1NUhPTnFhZGlfQzhUcjdZaFd5anV0NHp1LS1rejlXUHpOYkR6X2ItYkJsNUl3T0ZCRHk0VnlzMXE2WTZzajVocXFjSDR3MDI0WWItTVBVNlQ3T2haQXFVWUl2WnhINEJ1cVcxNXNSUUNiRTJ3a0Nxd0tqejVwejlFc25qUQ?oc=5",
-   "published_utc": "2026-12-01T07:17:25Z",
-   "first_seen_utc": "2026-12-02T11:05:38Z"
-  },
-  {
-   "id": "gn:CBMingFBVV95cUxPSWc2cXQtT3g3Ymtqdm1hcHlSOFh5bDk2MUhyZGd6WUZZVGJFMEk5VjF0SHM4Ym0zM2IxLVNHeURRZ0JQQVJRWEhta2ttWGRGSHYyaVBhbmF1ODBidUc3LU9DdU9BbUZ2QU1ONmtzMVJCeWhjdGJ4N1NSbzFVRDN0SzBBaEdSUE9UWlVGdS04RWNHWTFLSGJyV0pzZkRidw",
-   "kind": "news",
-   "lang": "en",
-   "title": "Weak Mag. 2.5 Earthquake - Panama on Tuesday, Dec 1, 2026, at 02:11 am (GMT -5)",
-   "source": "Volcano Discovery",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWc2cXQtT3g3Ymtqdm1hcHlSOFh5bDk2MUhyZGd6WUZZVGJFMEk5VjF0SHM4Ym0zM2IxLVNHeURRZ0JQQVJRWEhta2ttWGRGSHYyaVBhbmF1ODBidUc3LU9DdU9BbUZ2QU1ONmtzMVJCeWhjdGJ4N1NSbzFVRDN0SzBBaEdSUE9UWlVGdS04RWNHWTFLSGJyV0pzZkRidw?oc=5",
-   "published_utc": "2026-12-01T07:17:24Z",
-   "first_seen_utc": "2026-12-02T11:05:38Z"
-  },
-  {
-   "id": "gn:CBMingFBVV95cUxPS2tJcmxyMXIzREJ5MzdXTFZJSTBqVzZlbnloMGxmdEhPdFB3NXBJOHU1eS0yN2NNZktPa2lzRm9udzA0S2wtaFNKTFpNS3RnRERSTnV4VDdqSG9ZYlBabXB5LXc5aFNaaTNwY1RJOFhvcDhfalRGZ2l0ZlFyUU9QdmlkbDRhaFV1VXdMMG5Lek5Hc1JYbGF3WkNqWUxYQQ",
-   "kind": "news",
-   "lang": "en",
-   "title": "Light mag. 3.2 earthquake - Provincia de Veraguas, 41 km southwest of Ocu, Provincia de Herrera, Panama, on Tuesday, Dec 1, 2026, at 02:05 am (GMT -5)",
-   "source": "Volcano Discovery",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS2tJcmxyMXIzREJ5MzdXTFZJSTBqVzZlbnloMGxmdEhPdFB3NXBJOHU1eS0yN2NNZktPa2lzRm9udzA0S2wtaFNKTFpNS3RnRERSTnV4VDdqSG9ZYlBabXB5LXc5aFNaaTNwY1RJOFhvcDhfalRGZ2l0ZlFyUU9QdmlkbDRhaFV1VXdMMG5Lek5Hc1JYbGF3WkNqWUxYQQ?oc=5",
-   "published_utc": "2026-12-01T07:07:22Z",
-   "first_seen_utc": "2026-12-02T11:05:38Z"
-  },
-  {
-   "id": "gn:CBMingFBVV95cUxOMW85Q2I3dFkwN2RpSG1DOFIwMHk5YjhFdnNCQXV4ejF3QzhpSVNpaEpIOHhFa292Q0tBcGxmbFdPU0V1VGdwYS1VeW0yTnFwSldONk83MFRvQ1Nyb0NQQkV5SGtjendHZXBRY2NjZnpmY2laUS1RMGZxWDJZWlJOSVljSVVGeTR1UWFrY2RidXZsZEdFd2FmYTI4MFp4Zw",
-   "kind": "news",
-   "lang": "en",
-   "title": "Weak mag. 2.7 earthquake - 36 km south of Ocu, Provincia de Herrera, Panama, on Tuesday, Dec 1, 2026, at 02:10 am (GMT -5)",
-   "source": "Volcano Discovery",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMW85Q2I3dFkwN2RpSG1DOFIwMHk5YjhFdnNCQXV4ejF3QzhpSVNpaEpIOHhFa292Q0tBcGxmbFdPU0V1VGdwYS1VeW0yTnFwSldONk83MFRvQ1Nyb0NQQkV5SGtjendHZXBRY2NjZnpmY2laUS1RMGZxWDJZWlJOSVljSVVGeTR1UWFrY2RidXZsZEdFd2FmYTI4MFp4Zw?oc=5",
-   "published_utc": "2026-12-01T07:02:13Z",
-   "first_seen_utc": "2026-12-02T11:05:38Z"
-  },
-  {
-   "id": "gn:CBMingFBVV95cUxPZkNLZDJiRF85MWx5b3diOUpmNmlpSlhUQUJVQWExNUpCT3pYNUNpTmhxSmZOT2l2dXJQbW1xUXVCb2ZoLTFPSVVzSWxDUi15cjBoOFcxUEk0amNkOEc3R3ZER0dfc0dpbTZiODcyRFhyclVNZlZqV1ZXWGdSQ3lBS0FGRHBpc0dBckdMV0NEcWhSLTdIazZnYTY3UWhKdw",
-   "kind": "news",
-   "lang": "en",
-   "title": "Weak mag. 2.6 earthquake - 35 km south of Ocu, Provincia de Herrera, Panama, on Tuesday, Dec 1, 2026, at 12:34 am (GMT -5)",
-   "source": "Volcano Discovery",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZkNLZDJiRF85MWx5b3diOUpmNmlpSlhUQUJVQWExNUpCT3pYNUNpTmhxSmZOT2l2dXJQbW1xUXVCb2ZoLTFPSVVzSWxDUi15cjBoOFcxUEk0amNkOEc3R3ZER0dfc0dpbTZiODcyRFhyclVNZlZqV1ZXWGdSQ3lBS0FGRHBpc0dBckdMV0NEcWhSLTdIazZnYTY3UWhKdw?oc=5",
-   "published_utc": "2026-12-01T06:57:02Z",
-   "first_seen_utc": "2026-12-02T11:05:38Z"
-  },
-  {
-   "id": "gn:CBMingFBVV95cUxNMVEzX3FDSUhzMEN6V1JNU1M5ZnNKZHdhV3lwLVRNU2J3OU9BcHRuMUE5emJHZ2VOcmd4M2ItNlZwS0VXREp2US1Td0Nfd3BIVGw5RFEzNmFlUXdxcXRPNlYwUEZkWWp3TXN0amxCVUV4cDFNME1BRjU2ODg3VDJxSlA4MzVzTm95NmVDRWJsR1BaRmdFY3BtYWgyWl9SZw",
-   "kind": "news",
-   "lang": "en",
-   "title": "Weak mag. 2.7 earthquake - North Pacific Ocean, 90 km southwest of Santiago, Provincia de Veraguas, Panama, on Tuesday, Dec 1, 2026, at 01:00 am (GMT -5)",
-   "source": "Volcano Discovery",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMVEzX3FDSUhzMEN6V1JNU1M5ZnNKZHdhV3lwLVRNU2J3OU9BcHRuMUE5emJHZ2VOcmd4M2ItNlZwS0VXREp2US1Td0Nfd3BIVGw5RFEzNmFlUXdxcXRPNlYwUEZkWWp3TXN0amxCVUV4cDFNME1BRjU2ODg3VDJxSlA4MzVzTm95NmVDRWJsR1BaRmdFY3BtYWgyWl9SZw?oc=5",
-   "published_utc": "2026-12-01T06:22:23Z",
-   "first_seen_utc": "2026-12-02T11:05:38Z"
-  },
-  {
-   "id": "gn:CBMiuwFBVV95cUxQcEJRdzlfWkpjZHVTeFFNUUl5WVQtN29tazA5U0VLZlpTYi0zLTZ5TGx5ZFNOU3ZVVWd2VUFUaWE4NTNiT1RITERURF9YOG1FdVh2bmM1MjVxdEpMWUZOUlhYY0dIZEE0Mm9wVVowYVd3Ny1Dbk1TaEliYjdOTVJ6aXhNWnZ1aF9kYmpLRlJDbUZUSnBBb0Q3Qzg3NnUwemtXS3dxZzJHdmlXMXVLdXZNeFhyQUhhbExQNWE0",
-   "kind": "news",
-   "lang": "es",
-   "title": "El sismo golpeó a los bomberos: 37 estaciones afectadas y $20 millones para recuperarlas",
-   "source": "La Prensa Panamá",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcEJRdzlfWkpjZHVTeFFNUUl5WVQtN29tazA5U0VLZlpTYi0zLTZ5TGx5ZFNOU3ZVVWd2VUFUaWE4NTNiT1RITERURF9YOG1FdVh2bmM1MjVxdEpMWUZOUlhYY0dIZEE0Mm9wVVowYVd3Ny1Dbk1TaEliYjdOTVJ6aXhNWnZ1aF9kYmpLRlJDbUZUSnBBb0Q3Qzg3NnUwemtXS3dxZzJHdmlXMXVLdXZNeFhyQUhhbExQNWE0?oc=5",
-   "published_utc": "2026-12-01T04:57:03Z",
-   "first_seen_utc": "2026-12-01T12:15:21Z"
-  },
-  {
-   "id": "gn:CBMiiwFBVV95cUxQQnpWLW50QVpVTFNEY3J5SFZQc0YyYzRUbnBsSEluYmEzRVgyWVpfZXN3T3ZMX1BxTHBqT3hrNjNnMXdoaWxBeTVBN2w2NmlQVmpnRTJGbDJtbFc5dHZzb1F2RS1jbjhXMHhTbmVLa3R4eDdiTGJSVVpYeGNPQ2ZxUWt6b0E5NlI1NkZV",
-   "kind": "news",
-   "lang": "es",
-   "title": "Después del sismo: ¿qué Panamá estamos reconstruyendo?",
-   "source": "La Prensa Panamá",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQnpWLW50QVpVTFNEY3J5SFZQc0YyYzRUbnBsSEluYmEzRVgyWVpfZXN3T3ZMX1BxTHBqT3hrNjNnMXdoaWxBeTVBN2w2NmlQVmpnRTJGbDJtbFc5dHZzb1F2RS1jbjhXMHhTbmVLa3R4eDdiTGJSVVpYeGNPQ2ZxUWt6b0E5NlI1NkZV?oc=5",
-   "published_utc": "2026-12-01T03:19:37Z",
-   "first_seen_utc": "2026-12-01T12:15:21Z"
-  },
-  {
-   "id": "gn:CBMingFBVV95cUxNT0J4d0NLSS1kbTI2QXBJZ1pneGwyR2sxakZWLXl1aGF6Tm93Zld3UGNrSmM5UXRaeGNMeXh5N1JIZmRXa3BRMlNVcjBzVnl3cWJ0VlpnWVNUYlF4akxhWk1jQ2xlZ29KaDJkTDJPejNZSkZLNElUc2NFVVV0emNtamd6SWFSTjBKXzJBUlVhWTIzdzFGcHB5WUJMNXlKUQ",
-   "kind": "news",
-   "lang": "en",
-   "title": "Light mag. 3.5 earthquake - North Pacific Ocean, 80 km southwest of Santiago, Provincia de Veraguas, Panama, on Monday, Nov 30, 2026, at 09:12 pm (GMT -5)",
-   "source": "Volcano Discovery",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT0J4d0NLSS1kbTI2QXBJZ1pneGwyR2sxakZWLXl1aGF6Tm93Zld3UGNrSmM5UXRaeGNMeXh5N1JIZmRXa3BRMlNVcjBzVnl3cWJ0VlpnWVNUYlF4akxhWk1jQ2xlZ29KaDJkTDJPejNZSkZLNElUc2NFVVV0emNtamd6SWFSTjBKXzJBUlVhWTIzdzFGcHB5WUJMNXlKUQ?oc=5",
-   "published_utc": "2026-12-01T02:29:49Z",
-   "first_seen_utc": "2026-12-01T12:15:21Z"
-  },
-  {
-   "id": "gn:CBMinwFBVV95cUxPU1Q5bWxPdVI4YWgxX2U1dkpjM0NXdGNyaHZXbktWSjNqQ3phTFRnek1nbk9TN3ViVnlOa2U5RUo0OXFaN0F3TGwzZWlUVVF0SC1xLWlzWWhtaHB4TW9Bdm5UeEVPTmFEQnJNZUtSeHhCWHBKak1tczFSLTg5bW0xMVktY3ZPZE9qTEJIQzRWZ25qRl83QV9zU1FySjA3SUE",
-   "kind": "news",
-   "lang": "es",
-   "title": "Terremoto leve mag. 3.5 - Océano Pacífico Norte, 80 km al suroeste de Santiago, Veraguas, Panamá, Monday 30 Nov 2026 a las 21:12 (GMT -5)",
-   "source": "Volcano Discovery",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU1Q5bWxPdVI4YWgxX2U1dkpjM0NXdGNyaHZXbktWSjNqQ3phTFRnek1nbk9TN3ViVnlOa2U5RUo0OXFaN0F3TGwzZWlUVVF0SC1xLWlzWWhtaHB4TW9Bdm5UeEVPTmFEQnJNZUtSeHhCWHBKak1tczFSLTg5bW0xMVktY3ZPZE9qTEJIQzRWZ25qRl83QV9zU1FySjA3SUE?oc=5",
-   "published_utc": "2026-12-01T02:27:17Z",
-   "first_seen_utc": "2026-12-01T12:15:21Z"
-  },
-  {
-   "id": "gn:CBMifkFVX3lxTE9KLWJXNWdmYlVKNm5VTWRiSVNXT1AwNFBPOXp3eW9DRjNINjRYTGs5Q3ZHZTVBcF9nS0JSVnE1WVZSdC1DY2Z5aHZ4V3Azc2QwUXJ2UnprSDMtaUNOSEYyNENCbmFFUE1tbnNSLTkwV3NvU3czak1aZmZ3dFA1UQ",
-   "kind": "news",
-   "lang": "en",
-   "title": "Distrito de Boquete, Provincia de Chiriqui, Panama, Earthquakes: Latest Quakes",
-   "source": "Volcano Discovery",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KLWJXNWdmYlVKNm5VTWRiSVNXT1AwNFBPOXp3eW9DRjNINjRYTGs5Q3ZHZTVBcF9nS0JSVnE1WVZSdC1DY2Z5aHZ4V3Azc2QwUXJ2UnprSDMtaUNOSEYyNENCbmFFUE1tbnNSLTkwV3NvU3czak1aZmZ3dFA1UQ?oc=5",
-   "published_utc": "2026-12-01T01:20:10Z",
-   "first_seen_utc": "2026-12-02T11:05:38Z"
-  },
-  {
-   "id": "gn:CBMiqgFBVV95cUxOczNVaHhQVnh0NE90dUxqd0tCekhQR0RQMmJWNVZsQzRqM2lEQS1TOWphdEh0bktVWXJsbkFDZnI5Um9BNjFfSTNsSWg3R3RvajZiT2dMYm0yaXc0YXZTSnNPMWZZWVY2UUwzRW5mYktROVBPWTY5LW5MU1hPRGtVWklGUjFhWEt2em04dFhPcnhkSExEcXBMQ0RxT00xLW5uQXRzV21IcnRvdw",
-   "kind": "news",
-   "lang": "en",
-   "title": "Moderate mag. 4.1 earthquake (unconfirmed) - North Pacific Ocean, 96 km south of Las Tablas, Provincia de Los Santos, Panama, on Monday, Nov 30, 2026, at 08:07 pm (GMT -5)",
-   "source": "Volcano Discovery",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOczNVaHhQVnh0NE90dUxqd0tCekhQR0RQMmJWNVZsQzRqM2lEQS1TOWphdEh0bktVWXJsbkFDZnI5Um9BNjFfSTNsSWg3R3RvajZiT2dMYm0yaXc0YXZTSnNPMWZZWVY2UUwzRW5mYktROVBPWTY5LW5MU1hPRGtVWklGUjFhWEt2em04dFhPcnhkSExEcXBMQ0RxT00xLW5uQXRzV21IcnRvdw?oc=5",
-   "published_utc": "2026-12-01T01:17:41Z",
-   "first_seen_utc": "2026-12-01T12:15:21Z"
-  },
-  {
-   "id": "gn:CBMiqwFBVV95cUxOT2VHWHY5NC1uRVo3eUkzdFVYOHhFbkNycTdXcGkzYWhsWFJkTzhaQkFuZjVDNnlBdU9fcDlPMzJTb3hXdkpjN2hTSGpLajJZMFpsMENBNVBWVjRTb0JydUxJZzVwcGNYZlg0WTB3a1RmTmpyQ21mZHBLZWZKZHpXTTBONDJnQUxiVkZLT2dtVTFNeVJFcGFZTUxfU3RwZ1RiUmRnSXhtbFBTQWM",
-   "kind": "news",
-   "lang": "es",
-   "title": "Terremoto moderado mag. 4.1 (inconfirmado) - Océano Pacífico Norte, 96 km al sur de Las Tablas, Los Santos, Panamá, Monday 30 Nov 2026 a las 20:07 (GMT -5)",
-   "source": "Volcano Discovery",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT2VHWHY5NC1uRVo3eUkzdFVYOHhFbkNycTdXcGkzYWhsWFJkTzhaQkFuZjVDNnlBdU9fcDlPMzJTb3hXdkpjN2hTSGpLajJZMFpsMENBNVBWVjRTb0JydUxJZzVwcGNYZlg0WTB3a1RmTmpyQ21mZHBLZWZKZHpXTTBONDJnQUxiVkZLT2dtVTFNeVJFcGFZTUxfU3RwZ1RiUmRnSXhtbFBTQWM?oc=5",
-   "published_utc": "2026-12-01T01:12:58Z",
-   "first_seen_utc": "2026-12-01T12:15:21Z"
-  },
-  {
-   "id": "gn:CBMinwFBVV95cUxNM1hnb0o0OVlXNnJyWkVLbUZNZko1cHo0c1k4eXppWnJjSExlLTR2YkdOX0h0UkVjM1VVeTNHT0l3N1NlbkM3RHJpeFUxX0ZsaE9SaUtpdDZXUjhHcmJ0ZW5sLUlFV1FRX3U2OGFMTDFiVFZuQjNzMWhYeEZnVHZTWXVoVW8wVmNKRUNZNkJyT2RwWVVDOGVkQUttdl9UVGs",
-   "kind": "news",
-   "lang": "es",
-   "title": "Terremoto moderado mag. 4.0 - Panama, Tuesday 1 Dec 2026 a las 05:57 (GMT -5)",
-   "source": "Volcano Discovery",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1hnb0o0OVlXNnJyWkVLbUZNZko1cHo0c1k4eXppWnJjSExlLTR2YkdOX0h0UkVjM1VVeTNHT0l3N1NlbkM3RHJpeFUxX0ZsaE9SaUtpdDZXUjhHcmJ0ZW5sLUlFV1FRX3U2OGFMTDFiVFZuQjNzMWhYeEZnVHZTWXVoVW8wVmNKRUNZNkJyT2RwWVVDOGVkQUttdl9UVGs?oc=5",
-   "published_utc": "2026-12-01T01:05:41Z",
-   "first_seen_utc": "2026-12-01T12:15:21Z"
-  },
-  {
-   "id": "gn:CBMirgFBVV95cUxQc2FPM3NmRzc0dVZpRUZxRE9iU0s1QWlxR29pNUtjbUQ1aVAzUmZpS0p5TkRrcWJMVzF0UW5UdmNaT2ctS3JjUXd1QnhWTnFmRmp0cUJxX3ZBdHdlNXotOFJ4a3hkZUFWNkpjUVZYZnA3MERxQ2pLdXRiWWxkakhnLTlWQ2lmUnJsd2xQcGJBck4ybmZlNE8tRzM4elFjS1FvcUhKdjEtWFljZlRselE",
-   "kind": "news",
-   "lang": "es",
-   "title": "Tabasqueños Fueron Sorprendidos por el Sismo Magnitud 6.8 con Epicentro en Chiapas",
-   "source": "Diario CAMBIO 22",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2FPM3NmRzc0dVZpRUZxRE9iU0s1QWlxR29pNUtjbUQ1aVAzUmZpS0p5TkRrcWJMVzF0UW5UdmNaT2ctS3JjUXd1QnhWTnFmRmp0cUJxX3ZBdHdlNXotOFJ4a3hkZUFWNkpjUVZYZnA3MERxQ2pLdXRiWWxkakhnLTlWQ2lmUnJsd2xQcGJBck4ybmZlNE8tRzM4elFjS1FvcUhKdjEtWFljZlRselE?oc=5",
-   "published_utc": "2026-12-01T00:52:54Z",
-   "first_seen_utc": "2026-12-01T12:15:21Z"
-  },
-  {
-   "id": "gn:CBMiowFBVV95cUxQcGpUeUZmRXJmeVVlRzJNcFVEai05MXE3Q1k3WWJtZncyRmpBYmlpczUxS3VaTVlyRHpfcE9JRVNOZzgtY245Nlp5OC1BT25UMzItaGtTanZTWlJDRWlTTDEzOTJULUpSTEg5VXlnYlMzREM2ZlJrRk9rRTUybldDc1MyZDBhZVdCaGxLZThZRVlzMFV1YzIwSVZaUkZpc0Rqbkxn",
-   "kind": "news",
-   "lang": "es",
-   "title": "Sismo de 6,8 con epicentro en México se siente en Guatemala",
-   "source": "2001 Online",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcGpUeUZmRXJmeVVlRzJNcFVEai05MXE3Q1k3WWJtZncyRmpBYmlpczUxS3VaTVlyRHpfcE9JRVNOZzgtY245Nlp5OC1BT25UMzItaGtTanZTWlJDRWlTTDEzOTJULUpSTEg5VXlnYlMzREM2ZlJrRk9rRTUybldDc1MyZDBhZVdCaGxLZThZRVlzMFV1YzIwSVZaUkZpc0Rqbkxn?oc=5",
-   "published_utc": "2026-12-01T00:04:47Z",
-   "first_seen_utc": "2026-12-01T12:15:21Z"
-  },
-  {
-   "id": "gn:CBMirwFBVV95cUxNZDNrUGNicHppRGtQQVRFM1pMOFJKWVdzcmtvSWhHTC1mWm9HelNkdV8tQjFBckIwY1pMcjA5SnN2QVpiTk0yMUlHUkFOSURXSkR6X3Zqbm1PX0dIZjYwdWhEVEJqRzRqTEhEbnQ5bDFXZUxZZWxuSjlabXlhSGhiUk9ZMmx0ZkhpZWdvNmpTdUhBd2xrQ2dkRzRDVDgxTi16Zjl4dnpCMmVEWHNxdTNB",
-   "kind": "news",
-   "lang": "es",
-   "title": "Sismo de Magnitud 6.8 en Chiapas Genera Reportes de Percepción en Mérida y Progreso",
-   "source": "Diario CAMBIO 22",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZDNrUGNicHppRGtQQVRFM1pMOFJKWVdzcmtvSWhHTC1mWm9HelNkdV8tQjFBckIwY1pMcjA5SnN2QVpiTk0yMUlHUkFOSURXSkR6X3Zqbm1PX0dIZjYwdWhEVEJqRzRqTEhEbnQ5bDFXZUxZZWxuSjlabXlhSGhiUk9ZMmx0ZkhpZWdvNmpTdUhBd2xrQ2dkRzRDVDgxTi16Zjl4dnpCMmVEWHNxdTNB?oc=5",
-   "published_utc": "2026-11-30T22:54:16Z",
-   "first_seen_utc": "2026-11-30T23:33:30Z"
-  },
-  {
-   "id": "gn:CBMinwFBVV95cUxNOVp4Z09STlZEam1kaUZ3Z2pqc0lET091eFM5TDY1ajZGZENLU1haeWZiRXFmbWJBZ3c3MnQyaFBRWXdaaVBGQml0QmpiVGdnUVl5VGkxbVBiVGZlVEVBaFJQR1E1X0pmdThvcERTNGhqQVBBdkRyYTQwRDBCNEMzNWRJaWxOQlFsazAwdXFOeTM3QnY1MkVBaFFnRFExaW8",
-   "kind": "news",
-   "lang": "en",
-   "title": "Light mag. 3.2 earthquake - Provincia de Veraguas, 45 km southwest of Ocu, Provincia de Herrera, Panama, on Monday, Nov 30, 2026, at 04:30 pm (GMT -5)",
-   "source": "Volcano Discovery",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOVp4Z09STlZEam1kaUZ3Z2pqc0lET091eFM5TDY1ajZGZENLU1haeWZiRXFmbWJBZ3c3MnQyaFBRWXdaaVBGQml0QmpiVGdnUVl5VGkxbVBiVGZlVEVBaFJQR1E1X0pmdThvcERTNGhqQVBBdkRyYTQwRDBCNEMzNWRJaWxOQlFsazAwdXFOeTM3QnY1MkVBaFFnRFExaW8?oc=5",
-   "published_utc": "2026-11-30T22:52:03Z",
-   "first_seen_utc": "2026-12-02T11:05:38Z"
-  },
-  {
-   "id": "gn:CBMi1AFBVV95cUxOY2MyaU8wVUJoRFFkZ0hOSnoxTXVXUld6b1o2YXBrZHJsR1dhT2VCLXMxakYzOU95bnFwWjc0UmtmWDZ1Y29NVnVTWTI3OXNmODRqUnpidDFJVUFLS2VQd1ZKTXVKTmdFQnBuYUhtNkhqalphRUpoZE0xV25zd0NKeUJRWnFMTndEdVVWVnBSQ2lsZ2NPbVhWdTlwSURtMnhVY1lyNVRTVlhBM2lDU2VtTUtBejRoMU82V0lsNkpPbnAzQ0RDVmY2RzlWR2V3SEVvRmhuXw",
-   "kind": "news",
-   "lang": "es",
-   "title": "Alcalde de Olá denuncia robo de cableado eléctrico en planteles afectados por el sismo",
-   "source": "Panamá América",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY2MyaU8wVUJoRFFkZ0hOSnoxTXVXUld6b1o2YXBrZHJsR1dhT2VCLXMxakYzOU95bnFwWjc0UmtmWDZ1Y29NVnVTWTI3OXNmODRqUnpidDFJVUFLS2VQd1ZKTXVKTmdFQnBuYUhtNkhqalphRUpoZE0xV25zd0NKeUJRWnFMTndEdVVWVnBSQ2lsZ2NPbVhWdTlwSURtMnhVY1lyNVRTVlhBM2lDU2VtTUtBejRoMU82V0lsNkpPbnAzQ0RDVmY2RzlWR2V3SEVvRmhuXw?oc=5",
-   "published_utc": "2026-11-30T22:03:26Z",
-   "first_seen_utc": "2026-11-30T23:33:30Z"
-  },
-  {
-   "id": "gn:CBMipAFBVV95cUxOSW9DVDNpREdjc0prdTZVRlFrSXpJQ0xEMFNBQWtlVDlmU2tmQW9HbnNWTmFiZkNKVGNnLThrWkN0UDdaZUZkWTdTTUhERmdTR0l1aFVxM1kwemRIb2FiZU1HaXlkYjRpdXZERkNkQm9wbGduVzJzcUJzN29IcUxOTzZIeTBMaHRPQVRmRG1lNkNub2VRSnZEMzRqM3ZFSUZwWl9NeQ",
-   "kind": "news",
-   "lang": "es",
-   "title": "Sin Afectaciones en Campeche tras Sismo; Protección Civil Mantiene Monitoreo",
-   "source": "Diario CAMBIO 22",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSW9DVDNpREdjc0prdTZVRlFrSXpJQ0xEMFNBQWtlVDlmU2tmQW9HbnNWTmFiZkNKVGNnLThrWkN0UDdaZUZkWTdTTUhERmdTR0l1aFVxM1kwemRIb2FiZU1HaXlkYjRpdXZERkNkQm9wbGduVzJzcUJzN29IcUxOTzZIeTBMaHRPQVRmRG1lNkNub2VRSnZEMzRqM3ZFSUZwWl9NeQ?oc=5",
-   "published_utc": "2026-11-30T22:01:32Z",
-   "first_seen_utc": "2026-11-30T23:33:30Z"
-  },
-  {
-   "id": "gn:CBMinwFBVV95cUxQaVR6RVhRVVpEWDhkY2NPczVVdjZQNGRjNmpnVklXN3VfamRSOEE4aVRfZHAwb1J1dHVGNjREazA4V3Z5TDFlWGRua3pLOUpBdHJHRFR6VmNPMnBWR3lVUWp0eFFPTWRjb1hnU1VRMmo3N2pVeS01UjVEWFhxUjNQQW1xZ0k0X01IbHdYOUZnMjZsQlB2MFcySHZPeGtBdkE",
-   "kind": "news",
-   "lang": "en",
-   "title": "Situation Report on the Earthquake in Panama (12 October – 20 November 2026)",
-   "source": "ReliefWeb",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaVR6RVhRVVpEWDhkY2NPczVVdjZQNGRjNmpnVklXN3VfamRSOEE4aVRfZHAwb1J1dHVGNjREazA4V3Z5TDFlWGRua3pLOUpBdHJHRFR6VmNPMnBWR3lVUWp0eFFPTWRjb1hnU1VRMmo3N2pVeS01UjVEWFhxUjNQQW1xZ0k0X01IbHdYOUZnMjZsQlB2MFcySHZPeGtBdkE?oc=5",
-   "published_utc": "2026-11-30T21:33:07Z",
-   "first_seen_utc": "2026-12-01T12:15:21Z"
-  },
-  {
-   "id": "gn:CBMinwFBVV95cUxOY1V5UHJPTnZKRDhQNDhCQkZKS053VGhQNVc0VldtV3YxaDdndWhrLVA5ZVdTOFpvM2hmRjNXV0lJUVlDUDFFYlYxVF9UQWdIQWdmNUVuWEUzZWltTkVlbk9SRFpDa1h3eU03TDRzQVpIMHZVLWNORklPN0J0ZnJoa1VFdGxISEVoZzRWdDRxYjRtaHp4TmNsb3NhUUFFS2M",
-   "kind": "news",
-   "lang": "en",
-   "title": "Light mag. 3.1 earthquake - 32 km southwest of Las Tablas, Provincia de Los Santos, Panama, on Monday, Nov 30, 2026, at 11:40 am (GMT -5)",
-   "source": "Volcano Discovery",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY1V5UHJPTnZKRDhQNDhCQkZKS053VGhQNVc0VldtV3YxaDdndWhrLVA5ZVdTOFpvM2hmRjNXV0lJUVlDUDFFYlYxVF9UQWdIQWdmNUVuWEUzZWltTkVlbk9SRFpDa1h3eU03TDRzQVpIMHZVLWNORklPN0J0ZnJoa1VFdGxISEVoZzRWdDRxYjRtaHp4TmNsb3NhUUFFS2M?oc=5",
-   "published_utc": "2026-11-30T21:31:42Z",
-   "first_seen_utc": "2026-11-30T23:33:30Z"
   }
  ]
 }
