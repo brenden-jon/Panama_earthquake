@@ -1,6 +1,66 @@
 {
- "updated_utc": "2026-12-22T21:29:25Z",
+ "updated_utc": "2026-12-23T01:40:28Z",
  "items": [
+  {
+   "id": "gn:CBMipAFBVV95cUxNenV1ZW5rZVRMMjZuZndrQUkxV2N3aUpVRThjcHV2MHBXLU9HZVQ3S2VtdFM0UmJqc0hoa25zWGdLN3JiaW9IZldWcWdJa3BDWHFsRFhKSGthNXF2N2JIaGFrUHVIZXJjVXFXNkFYYTJSZVlRQWszS3VTWkI4ajVlbkVPYm9YSTRZX2RHZjNqazFhSVg1WmZZN1VqOEoxUTJvQVFzdw",
+   "kind": "news",
+   "lang": "es",
+   "title": "Temblor en Panamá hoy, 22 de diciembre: sismo de magnitud 5,0 se registra cerca de Tonosí",
+   "source": "DSN Noticias",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNenV1ZW5rZVRMMjZuZndrQUkxV2N3aUpVRThjcHV2MHBXLU9HZVQ3S2VtdFM0UmJqc0hoa25zWGdLN3JiaW9IZldWcWdJa3BDWHFsRFhKSGthNXF2N2JIaGFrUHVIZXJjVXFXNkFYYTJSZVlRQWszS3VTWkI4ajVlbkVPYm9YSTRZX2RHZjNqazFhSVg1WmZZN1VqOEoxUTJvQVFzdw?oc=5",
+   "published_utc": "2026-12-23T01:17:54Z",
+   "first_seen_utc": "2026-12-23T01:40:28Z"
+  },
+  {
+   "id": "gn:CBMijAFBVV95cUxOMXBLRGtNTkc4SS1XZndvYUxsaFVEemdscjRIakMzREZodi10QXBkWjVpMlo5bF9UNTFqTHppTXUwSE41QVg5UDBBaVRERXlmUkNSZnptU09aa0ZzQXlvdl96NXZqd1hCNkYtemp4VTFIZHM0c0dsQ2FYSFFaRk4tZkZtVFN3NjkwWVUzRQ",
+   "kind": "news",
+   "lang": "es",
+   "title": "Temblor hoy en Panamá: sismo de magnitud 5.0 sacudió a Tonosí, provincia de Los Santos",
+   "source": "Minuto60",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMXBLRGtNTkc4SS1XZndvYUxsaFVEemdscjRIakMzREZodi10QXBkWjVpMlo5bF9UNTFqTHppTXUwSE41QVg5UDBBaVRERXlmUkNSZnptU09aa0ZzQXlvdl96NXZqd1hCNkYtemp4VTFIZHM0c0dsQ2FYSFFaRk4tZkZtVFN3NjkwWVUzRQ?oc=5",
+   "published_utc": "2026-12-23T01:02:07Z",
+   "first_seen_utc": "2026-12-23T01:40:28Z"
+  },
+  {
+   "id": "gn:CBMi0gFBVV95cUxPZk80VmlJdWsxTlM2cGpua2FZUnRfelUwMmFONFlPVFRCenJfVWRFY1RVR3VQQThudjV6VUd6Rk9pRTBlM3FsM3Iwd0dRaWhSVWtlUWFPWFVIMXAwaGdRZTBzV2V4TUJNN1ItOTVVQmVNODM3ajBsTkZWOHBpRmVSeVI2WDU4Y2NKUUpvbm9yZUR2b0VOTVRkVlVNNE9aSy02YUwtelplSlMwTktxQmxiaHM0QklQV3lSSWRXYUxQT2M5bWlxTV9RR1VaQUJXeHFaSnc",
+   "kind": "news",
+   "lang": "es",
+   "title": "Sismo débil mag. 2.7 - 38 km al oeste de David, Provincia de Chiriquí, Panamá, Tuesday 22 Dec 2026 a las 23:13 (Tiempo Universal)",
+   "source": "Volcano Discovery",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZk80VmlJdWsxTlM2cGpua2FZUnRfelUwMmFONFlPVFRCenJfVWRFY1RVR3VQQThudjV6VUd6Rk9pRTBlM3FsM3Iwd0dRaWhSVWtlUWFPWFVIMXAwaGdRZTBzV2V4TUJNN1ItOTVVQmVNODM3ajBsTkZWOHBpRmVSeVI2WDU4Y2NKUUpvbm9yZUR2b0VOTVRkVlVNNE9aSy02YUwtelplSlMwTktxQmxiaHM0QklQV3lSSWRXYUxQT2M5bWlxTV9RR1VaQUJXeHFaSnc?oc=5",
+   "published_utc": "2026-12-22T23:20:00Z",
+   "first_seen_utc": "2026-12-23T01:40:28Z"
+  },
+  {
+   "id": "gn:CBMi0AFBVV95cUxOX0pFNGxUcmdJYkRKSldRemExQ0p1dW5KekZxQ1RqMVU0VGFwVFYzU0RNQ0Nrb3JzeWFjRmxpTnlDQmktVnhOYjc3Zkl6ZDE2RC1FN1lSNktudHZUWVg0UFkxNkF1X2c3TklrbllteTUwNDdIZHV4bC0tN0VkbUpyeGpKbmdjLWpzZjQ5dGF3U2ZuakEyQzJMSW5nNl96bTNzbzdUUTktbFFZeG5mTG1YWnVTRnJ1d1AtTXZHU3JrdzlOWlJjLW1NbU5ZOVB6RUFx",
+   "kind": "news",
+   "lang": "en",
+   "title": "Weak mag. 2.7 earthquake - Panama: A 3 km Al Este De Olivo Civil, Panamá, on Tuesday, Dec 22, 2026, at 11:13 pm (Universal Time)",
+   "source": "Volcano Discovery",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX0pFNGxUcmdJYkRKSldRemExQ0p1dW5KekZxQ1RqMVU0VGFwVFYzU0RNQ0Nrb3JzeWFjRmxpTnlDQmktVnhOYjc3Zkl6ZDE2RC1FN1lSNktudHZUWVg0UFkxNkF1X2c3TklrbllteTUwNDdIZHV4bC0tN0VkbUpyeGpKbmdjLWpzZjQ5dGF3U2ZuakEyQzJMSW5nNl96bTNzbzdUUTktbFFZeG5mTG1YWnVTRnJ1d1AtTXZHU3JrdzlOWlJjLW1NbU5ZOVB6RUFx?oc=5",
+   "published_utc": "2026-12-22T23:20:00Z",
+   "first_seen_utc": "2026-12-23T01:40:28Z"
+  },
+  {
+   "id": "gn:CBMizgFBVV95cUxNUHNWOTlEYWlKbDFnclRoTjFMWU1YSExUM0xPUTBFT2gwSlR1a1JSeVdlUUhxZWI5akl0eXpSMUZ4SFd3N0lNdmtyNC1QSVQ1Z3ZBX0E3dDZESXhjTF93azh2czJRUGlnM1QwZjVUekVDaDJnMnNORFBSMzA1Ym5idXUzcGdlc05aZlRXbXdPRHpPRU83akFfZHhsUXFKOXNBNWVhRUdzcUFBd0JFNkt6TWhyczFySGxYSUdJeHhVUk1jaGprZG1WSUhDbXU5QQ",
+   "kind": "news",
+   "lang": "es",
+   "title": "MOP repara 20 puentes afectados por el terremoto de octubre en el interior del país",
+   "source": "Panamá América",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUHNWOTlEYWlKbDFnclRoTjFMWU1YSExUM0xPUTBFT2gwSlR1a1JSeVdlUUhxZWI5akl0eXpSMUZ4SFd3N0lNdmtyNC1QSVQ1Z3ZBX0E3dDZESXhjTF93azh2czJRUGlnM1QwZjVUekVDaDJnMnNORFBSMzA1Ym5idXUzcGdlc05aZlRXbXdPRHpPRU83akFfZHhsUXFKOXNBNWVhRUdzcUFBd0JFNkt6TWhyczFySGxYSUdJeHhVUk1jaGprZG1WSUhDbXU5QQ?oc=5",
+   "published_utc": "2026-12-22T22:23:55Z",
+   "first_seen_utc": "2026-12-23T01:40:28Z"
+  },
+  {
+   "id": "gn:CBMiwgFBVV95cUxOZ3BYVVpRWjlPZmJOcmpDdk9IWEFJT19QbUNLZ0Y3TVZySDNUa25FQWZpRzl6bDF2SFB6NVBGdjR4TndIcXRDWjNQZnJ4bHM0QjFmNDc2RjR1WW1tOVpDdVBvYmVJZDY1M3pDS2ZvaTYySENxYW45aXBvaWlsYkZocjBnTDdXbWEweEZNWDNNMl9LR095NDFPNjRvNk14cXh2TmxrZk9qVk0tU3BuV2VSSlFqVlVlSFRsUnlKNFZlNDlWQdIBxwFBVV95cUxOSGZmblAxQm1peG1Cdy11X0RUX1BxdHBOWTVhbVZmSEtucjZhU1kzUmVXeWlIR2hTbWVqSXpTX0FfYkFUdm96Ym9kcTluUEY3MkF5NGY4Rlh5dE5ieEVoY0xobGYzaHRJTDNNRHJPSzA2NWFvaDB1ZXYzTWJHZDNYTGNqZzVwNDRJaHdURC1MLUdnczYybWxZYnNBdEVUWTlOc3RvTmVSTlBzN1BlaVducXZtMnpiV3lDUWg1aHFtdkJLOG5WWklF",
+   "kind": "news",
+   "lang": "es",
+   "title": "La fe y la solidaridad levantan nuevos hogares para familias afectadas por el terremoto en Parita",
+   "source": "Día a Día",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ3BYVVpRWjlPZmJOcmpDdk9IWEFJT19QbUNLZ0Y3TVZySDNUa25FQWZpRzl6bDF2SFB6NVBGdjR4TndIcXRDWjNQZnJ4bHM0QjFmNDc2RjR1WW1tOVpDdVBvYmVJZDY1M3pDS2ZvaTYySENxYW45aXBvaWlsYkZocjBnTDdXbWEweEZNWDNNMl9LR095NDFPNjRvNk14cXh2TmxrZk9qVk0tU3BuV2VSSlFqVlVlSFRsUnlKNFZlNDlWQdIBxwFBVV95cUxOSGZmblAxQm1peG1Cdy11X0RUX1BxdHBOWTVhbVZmSEtucjZhU1kzUmVXeWlIR2hTbWVqSXpTX0FfYkFUdm96Ym9kcTluUEY3MkF5NGY4Rlh5dE5ieEVoY0xobGYzaHRJTDNNRHJPSzA2NWFvaDB1ZXYzTWJHZDNYTGNqZzVwNDRJaHdURC1MLUdnczYybWxZYnNBdEVUWTlOc3RvTmVSTlBzN1BlaVducXZtMnpiV3lDUWg1aHFtdkJLOG5WWklF?oc=5",
+   "published_utc": "2026-12-22T21:01:00Z",
+   "first_seen_utc": "2026-12-23T01:40:28Z"
+  },
   {
    "id": "gn:CBMiwwFBVV95cUxNRnZ6U3ZlWk81clJ3QkgySnFIamZxZFQydldEM2VIMFprSzZyYTczV2U3bUpFT3NfaG8wenllQmJ5UG14TmJHZHhLSlZpRUFkWjI4SHB3NTVOc1hXdVRuZFM2ajNqTWFqcW1ZY25MZEoyU1JVT1ZqbHFESXZkbnlYd2JRMmNtMGw0YkVtYV9jV1pGTHVpNFVtXzkxbGdpZHJ3NTBiajRqSnlpU2R1THBmZ2QyekVKWXhDNXdpRWRMNFVOSjTSAcgBQVVfeXFMT045ajgtaXhrMURzRE9ZVEZIMFV3VGt4UjA1LTE4UlN0b1VNUU1aNVBQOFIwR3QzeWgySmJuN08xcGhkaHFrampuR2xLSlQwekgxOVQySGVZR3hTSDhPeEN6d0d3LUpzUEk2eDJlZnVaclhWMVl5UUdiSEZIS0ZyS3VRVVZYZ0NUZndwdHk1R1dDTVlodGlkUEc0cHowYUhPa184bmZmU3QzYVJkbW1vSFhacEhad2UzNGhtT1BfZHRzS0NJNXVSZGs",
    "kind": "news",
@@ -72,6 +132,16 @@
    "first_seen_utc": "2026-12-22T21:29:25Z"
   },
   {
+   "id": "gn:CBMiqwFBVV95cUxOUWRzLTFXejFHN0lkVU5MNzQ1N2RrYXNYaEJnb3Bvd2V4enAzcWFUVVNyZ0tYUmVXalhnYlhPM1ZvWDFMdHBUMy1LTURjODdkOXp1ZUtIMzQ4WVdqeUFqOXdIbGVFUGxWeDB1V2hCMkFSMWtlQXBpdXpSbjk2cHdsUng3WDVxbmNWYW9pZGZvREJhUU0wNU56eU51NEZhSzZsWmhUR0NQbUlFTUU",
+   "kind": "news",
+   "lang": "en",
+   "title": "Moderate mag. 4.5 earthquake - South of Panama on Tuesday, Dec 22, 2026, at 03:32 am (GMT -5)",
+   "source": "Volcano Discovery",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUWRzLTFXejFHN0lkVU5MNzQ1N2RrYXNYaEJnb3Bvd2V4enAzcWFUVVNyZ0tYUmVXalhnYlhPM1ZvWDFMdHBUMy1LTURjODdkOXp1ZUtIMzQ4WVdqeUFqOXdIbGVFUGxWeDB1V2hCMkFSMWtlQXBpdXpSbjk2cHdsUng3WDVxbmNWYW9pZGZvREJhUU0wNU56eU51NEZhSzZsWmhUR0NQbUlFTUU?oc=5",
+   "published_utc": "2026-12-22T17:32:25Z",
+   "first_seen_utc": "2026-12-23T01:40:28Z"
+  },
+  {
    "id": "gn:CBMikwFBVV95cUxPOHYzNmp5NzNOY2lBNDJHb3B2dmwxWmFEZEo1QVZzQmRQZDl2NGF3MmdENFJ6N0V2eVpBQzJIVmdObTNJRUltYXd1NjhjNHB0Q0xqYkk0eUZBb3pOUlNwZlRwWVRrUU9xQ2tfRzZKU0xaRGJzRldmUUp2R2J5X0VkNm1NR3VuWS1iU3ppUm1oNXEwYjQ",
    "kind": "news",
    "lang": "en",
@@ -80,6 +150,16 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHYzNmp5NzNOY2lBNDJHb3B2dmwxWmFEZEo1QVZzQmRQZDl2NGF3MmdENFJ6N0V2eVpBQzJIVmdObTNJRUltYXd1NjhjNHB0Q0xqYkk0eUZBb3pOUlNwZlRwWVRrUU9xQ2tfRzZKU0xaRGJzRldmUUp2R2J5X0VkNm1NR3VuWS1iU3ppUm1oNXEwYjQ?oc=5",
    "published_utc": "2026-12-22T16:44:04Z",
    "first_seen_utc": "2026-12-22T21:29:25Z"
+  },
+  {
+   "id": "gn:CBMilwFBVV95cUxOZ3h3OTcyZzN0OFVMWVFsMXRNaTVEb3lwNTFrR0hya0ZCTzlBWnI2bk1iRm9aVVdFZ0hNNUpqSjdGT2NnMEh5M2p6c0pkQ3c0aFJpOUllWHBJZ3FnZFVqZVAtc3I2OXF6WndrZHc0V01tQ3JBLWZLWlBkeVNScllzdEtoYWlCVF9YWkVDR00zQjVfNnM0bDhB",
+   "kind": "news",
+   "lang": "es",
+   "title": "Sismo de magnitud 3,2 cerca de Las Tablas, Panamá",
+   "source": "cedarnews.net",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ3h3OTcyZzN0OFVMWVFsMXRNaTVEb3lwNTFrR0hya0ZCTzlBWnI2bk1iRm9aVVdFZ0hNNUpqSjdGT2NnMEh5M2p6c0pkQ3c0aFJpOUllWHBJZ3FnZFVqZVAtc3I2OXF6WndrZHc0V01tQ3JBLWZLWlBkeVNScllzdEtoYWlCVF9YWkVDR00zQjVfNnM0bDhB?oc=5",
+   "published_utc": "2026-12-22T16:44:03Z",
+   "first_seen_utc": "2026-12-23T01:40:28Z"
   },
   {
    "id": "gn:CBMioAFBVV95cUxOQnktSE53b09rZlllaHJCdzR4TVNwVkxaVlh0ZlMyWDZnMHJPNVI0eEZCdnJ0YmhscFE0U2xYMTRyNDg4WWhGWWdud1h4VXZnMDNVd3BFQ1M2bWdnbUVyZWtodTVtdTlmXzFmQ2hnbnJTbHhjVG0yLWdLLU9pTGJHaGc3ZjF1VVVTQjRWRmFVTkZLdlA0TGplOWpqQ2N0MlYx",
@@ -5919,86 +5999,6 @@
    "source": "MUNDIARIO",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOVNKbEQyM0R3NDBTbTFVdXJUSDhOY296ZjlTRG12OWZqbkxDY1h3bG11bTVKT1dQb0NqSFdvRVNTcDhUc2FmbzFUZWM0Rk43OUZ1d1o1MVdRc2ZnQ1ZQUmJhV3d5dWJJbnJBcldVNEdfYmJCdDRGVXZ5ekx5S1FSRTYxUnB2OHpmdy1MaTItcFdRVHRjb2NUU3hxMXYxRU1wdUUtN05FZnJuUmxOVmo5Um4yTGp5VjlPZG9OTEhkZ9IBxAFBVV95cUxNbzI5LVNUU1lqbTZuSFVhdkFDeVVZTWVmMldUVUVuQWdaWFVfOXdwZ0xmTE03TXVpOEFzVzY3a0NkRTE5NWVCeHpzWDk0U2x0VDQ2WklIal9vLURzdDJCZ0loOThQUEZudU9QSzVVNXIwV0dBMHVUVXdoZWtva3ZodmhZWkRmZTFGaFQ4VVp2Uy1EOHBuZkw1T25zeWhBaFlBSjloU1VMa2xjY1ZaVTJWQlBzS3pycU8xOVFTWHU3YU1jOVQx?oc=5",
    "published_utc": "2026-12-14T11:23:41Z",
-   "first_seen_utc": "2026-12-15T03:57:46Z"
-  },
-  {
-   "id": "gn:CBMiswFBVV95cUxQZDZYRFpoNjNTSFpBNVB0cWtaTFRiUGFvVGp5cy10UWlmbkphZ3pLSmRiaFRlZGNHZnQtVzg2SU8yV1hUOXFzaWxjU0NXSUx1YlNsbUVPbG44YU5CZDdqLUFVQU1UTWl4YXRIRW5kU2ZReVVuQmZlLWhBa0Jtek9aVG44R2ZQS1pDaDlzbGNGN1ZMd2YyX2hsWGsyLWRFXzhHNnJmVEJPUUVLeDZXSG5kaFpSSQ",
-   "kind": "news",
-   "lang": "es",
-   "title": "Terremoto deja decenas de muertos y pueblos destruidos en China",
-   "source": "El Nuevo Dia (Colombia)",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZDZYRFpoNjNTSFpBNVB0cWtaTFRiUGFvVGp5cy10UWlmbkphZ3pLSmRiaFRlZGNHZnQtVzg2SU8yV1hUOXFzaWxjU0NXSUx1YlNsbUVPbG44YU5CZDdqLUFVQU1UTWl4YXRIRW5kU2ZReVVuQmZlLWhBa0Jtek9aVG44R2ZQS1pDaDlzbGNGN1ZMd2YyX2hsWGsyLWRFXzhHNnJmVEJPUUVLeDZXSG5kaFpSSQ?oc=5",
-   "published_utc": "2026-12-14T11:23:18Z",
-   "first_seen_utc": "2026-12-15T03:57:46Z"
-  },
-  {
-   "id": "gn:CBMizAFBVV95cUxOUlAzZ0xzQTJ4S1hVTjBZTEdFTE9nbUhSSnhyYk1XRTlYZlVTQ01OUm9BaXp4X3NnMXJ4UmtlamNWVVpfcjhDNFpVeE5BZ1htTDIwVWhfTDc4dTN5OUYyNTQ0LVU4OVVUcllIdUgzTnQ5Nm1CVVhMd0lWUW1BYWoxTGRDMlRRTDFyemY5QmoyaEJWdmdaNzV4SUplWTNzSUl4NmhqTVRGT3N5bzFSQXRXa3E0R0dQdk9qbDJTVGhPTm5hbWZIME9KNERfbHA",
-   "kind": "news",
-   "lang": "es",
-   "title": "El terremoto en China deja 62 muertos: cómo se compara con Venezuela y Colombia",
-   "source": "NewsDigitales",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUlAzZ0xzQTJ4S1hVTjBZTEdFTE9nbUhSSnhyYk1XRTlYZlVTQ01OUm9BaXp4X3NnMXJ4UmtlamNWVVpfcjhDNFpVeE5BZ1htTDIwVWhfTDc4dTN5OUYyNTQ0LVU4OVVUcllIdUgzTnQ5Nm1CVVhMd0lWUW1BYWoxTGRDMlRRTDFyemY5QmoyaEJWdmdaNzV4SUplWTNzSUl4NmhqTVRGT3N5bzFSQXRXa3E0R0dQdk9qbDJTVGhPTm5hbWZIME9KNERfbHA?oc=5",
-   "published_utc": "2026-12-14T10:41:00Z",
-   "first_seen_utc": "2026-12-15T03:57:46Z"
-  },
-  {
-   "id": "gn:CBMiugFBVV95cUxPN3dhdmRJNURhMERRbUc3WFNNdmNxcXlYWXZHVWR5ZElVclhueXpwdURQZ3UzMW5Sc21NSkZUYmV4b0hwT0N6bG15RHlVSXBqQ3J5T1NiM2g0WW5XOFFCRmYxcHFEWVBtbm5NZ0RDSGFDb3B0OUhOQTViVXJEN0V3SGVwLXBsMW5MMVZfZDFtU2ZaMkxielE4Sk50N2ZpdG54dWdObWlpOGU1ZXg3dXc3SzFOUmczVU03NlE",
-   "kind": "news",
-   "lang": "es",
-   "title": "Corregimientos afectados por el sismo, entre reconstrucción y reclamos",
-   "source": "www.metrolibre.com",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3dhdmRJNURhMERRbUc3WFNNdmNxcXlYWXZHVWR5ZElVclhueXpwdURQZ3UzMW5Sc21NSkZUYmV4b0hwT0N6bG15RHlVSXBqQ3J5T1NiM2g0WW5XOFFCRmYxcHFEWVBtbm5NZ0RDSGFDb3B0OUhOQTViVXJEN0V3SGVwLXBsMW5MMVZfZDFtU2ZaMkxielE4Sk50N2ZpdG54dWdObWlpOGU1ZXg3dXc3SzFOUmczVU03NlE?oc=5",
-   "published_utc": "2026-12-14T10:17:51Z",
-   "first_seen_utc": "2026-12-15T03:57:46Z"
-  },
-  {
-   "id": "gn:CBMi5AFBVV95cUxOc2xDSmJYZWtTZ19MSzBUdWItdVhDaUFNbEpkSGJHbktQNHFFeURqZUZkTkJ0dGNEMnZIRDlhaXFYa2VPWUc5NnBlR3hIa2tvb0xKU3hGYmhGVTlpWTR6WHV5U1RJY0JESHFlTmEydTNQdXJNX0xFS2E5N0Y4SVE1TjU0WU40VlVWb29aSlU1Z0hlRnBxYlFXMVo1bDVzbmdVVEh6U0RpUkZNUWtCZE1yM3YwMm1BUWxGbmV0aUptUzVyVVRuaGhOMC1VYWp5VVpzLWIxLWpEdTlqOFk4dXJSWmRvZmQ",
-   "kind": "news",
-   "lang": "es",
-   "title": "Sismo débil mag. 2.5 - Océano Pacífico Norte, 41 km al suroeste de David, Panamá, Monday 14 Dec 2026 a las 04:10 (GMT -5)",
-   "source": "Volcano Discovery",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOc2xDSmJYZWtTZ19MSzBUdWItdVhDaUFNbEpkSGJHbktQNHFFeURqZUZkTkJ0dGNEMnZIRDlhaXFYa2VPWUc5NnBlR3hIa2tvb0xKU3hGYmhGVTlpWTR6WHV5U1RJY0JESHFlTmEydTNQdXJNX0xFS2E5N0Y4SVE1TjU0WU40VlVWb29aSlU1Z0hlRnBxYlFXMVo1bDVzbmdVVEh6U0RpUkZNUWtCZE1yM3YwMm1BUWxGbmV0aUptUzVyVVRuaGhOMC1VYWp5VVpzLWIxLWpEdTlqOFk4dXJSWmRvZmQ?oc=5",
-   "published_utc": "2026-12-14T09:21:37Z",
-   "first_seen_utc": "2026-12-15T03:57:46Z"
-  },
-  {
-   "id": "gn:CBMijgFBVV95cUxQOWp1ZFZpN3dyNTlQbnZMTmtSYm9vT3VJQ1pGYWVJMHU4RnFQcHFCbVo5azVPT1lncF9QcC1vVnNHRll3T1R0ODdLVEthM2JlVmdBMFdoYTVXQUdTSWJHMUVCYTlseHlwblk2RGMyWGJEMDNDZEtwU002MUlVZlhkMndOMERnSllRV0RSd3VB",
-   "kind": "news",
-   "lang": "en",
-   "title": "M2.6 earthquake strikes near Pedregal, Panama",
-   "source": "cedarnews.net",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOWp1ZFZpN3dyNTlQbnZMTmtSYm9vT3VJQ1pGYWVJMHU4RnFQcHFCbVo5azVPT1lncF9QcC1vVnNHRll3T1R0ODdLVEthM2JlVmdBMFdoYTVXQUdTSWJHMUVCYTlseHlwblk2RGMyWGJEMDNDZEtwU002MUlVZlhkMndOMERnSllRV0RSd3VB?oc=5",
-   "published_utc": "2026-12-14T09:20:46Z",
-   "first_seen_utc": "2026-12-15T03:57:46Z"
-  },
-  {
-   "id": "gn:CBMikgFBVV95cUxQQzVPOEZqTko5eUVCbTlGTlNySEhoMGtYeEcyWnh3U18yVmkwaDdnbHp3TTFEMmVUQXVlUVpQXzg3cm1wSnlMWlRUNHlxOU1YZ0xTX2xLY2NGMDJvTjlBb2dRS2dQV05VaXprdFE5NXh0azYzd0pZUlRrX3VZcGVaQ1lveW9uVFdtdUhMWHhUM3dnQQ",
-   "kind": "news",
-   "lang": "es",
-   "title": "Sismo de magnitud 2,6 cerca de Pedregal, Panamá",
-   "source": "cedarnews.net",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQzVPOEZqTko5eUVCbTlGTlNySEhoMGtYeEcyWnh3U18yVmkwaDdnbHp3TTFEMmVUQXVlUVpQXzg3cm1wSnlMWlRUNHlxOU1YZ0xTX2xLY2NGMDJvTjlBb2dRS2dQV05VaXprdFE5NXh0azYzd0pZUlRrX3VZcGVaQ1lveW9uVFdtdUhMWHhUM3dnQQ?oc=5",
-   "published_utc": "2026-12-14T09:20:45Z",
-   "first_seen_utc": "2026-12-15T03:57:46Z"
-  },
-  {
-   "id": "gn:CBMizwFBVV95cUxPM3hIaEFaZWZIQWwzaFRyR0xvM0luaDB5YkJhcThrT2hmUXVSNGFGMW5ma3ZUdUxoTWlfaUFETnlBZE5xRVVDa1NjdnNyRU5ESERUXzlkZndXQjcwV2FGSnFHN2RPMnBsQS10Qk1sZGU4S2NibzUzRC1idXY4Rkg4d2huMGcxSnl1TVVuQzBKSXdYWXhVNDZuNGNRQW9ZRzB5UVVZZzc4S0JRYXpDLTVkNDk3aDJpR3AxMkVxRWhlekdnTzhfbW1lWV9KcThCRGPSAdQBQVVfeXFMT3hObWN1MDdTYW9JMGtwYW90WkJDeXNrUDhLMDJNb0hZeEQ5dkdzS0FCZUs1bDdHdjJocmFyNzJpWUIyWEJCSGNtMmYwR0RQLXNKTEJ4SXhoWVJ1UklFX1RqNFpBeC1lWlR6TWE5Ry1HVGhiZ3FySHVvbXZVSDl3djJEQVJDaVFTZ1JBUTJPYVFnNzJteTk4TzBMX01WZkw0cEF5Nng0RUx1U0pkZk9zWjZwbDBYU05Wd21iY29pLXNCa0RnczVGSjMxNi1hUHZodUhjTnE",
-   "kind": "news",
-   "lang": "es",
-   "title": "Un terremoto de magnitud 5,8 sacude Gansu, en el noroeste de China, y deja 61 muertos y 121 heridos",
-   "source": "EcoAvant.com",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM3hIaEFaZWZIQWwzaFRyR0xvM0luaDB5YkJhcThrT2hmUXVSNGFGMW5ma3ZUdUxoTWlfaUFETnlBZE5xRVVDa1NjdnNyRU5ESERUXzlkZndXQjcwV2FGSnFHN2RPMnBsQS10Qk1sZGU4S2NibzUzRC1idXY4Rkg4d2huMGcxSnl1TVVuQzBKSXdYWXhVNDZuNGNRQW9ZRzB5UVVZZzc4S0JRYXpDLTVkNDk3aDJpR3AxMkVxRWhlekdnTzhfbW1lWV9KcThCRGPSAdQBQVVfeXFMT3hObWN1MDdTYW9JMGtwYW90WkJDeXNrUDhLMDJNb0hZeEQ5dkdzS0FCZUs1bDdHdjJocmFyNzJpWUIyWEJCSGNtMmYwR0RQLXNKTEJ4SXhoWVJ1UklFX1RqNFpBeC1lWlR6TWE5Ry1HVGhiZ3FySHVvbXZVSDl3djJEQVJDaVFTZ1JBUTJPYVFnNzJteTk4TzBMX01WZkw0cEF5Nng0RUx1U0pkZk9zWjZwbDBYU05Wd21iY29pLXNCa0RnczVGSjMxNi1hUHZodUhjTnE?oc=5",
-   "published_utc": "2026-12-14T08:31:00Z",
-   "first_seen_utc": "2026-12-16T00:11:26Z"
-  },
-  {
-   "id": "gn:CBMiwwFBVV95cUxPM2RVeEdlZ041Zk54VjZwX01KZVJhdU5ZTTRnV2tQVXVXLVNFTk8tc2ltNnRsUUd4ajhUMlp1R1laVXR6TGxFZ1hVNFo5Z2haRjlNTkdSM2tBc25LUEpFR1Z3Wnh2SHNfdDN3TXYtUFJmVzcxZDlsT1RXQnB6MHc5eTh0S05iWElJbTFIa3c1TmdEdmFpd21XX2lLR19xREk1RDN3TlowVGp1b0t1YmplTTh5aDJHUXpBcEtaV3p6VWN2UVk",
-   "kind": "news",
-   "lang": "es",
-   "title": "Al menos 61 muertos y 121 heridos tras un terremoto de magnitud 5,8 en China",
-   "source": "Crónica Balear",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM2RVeEdlZ041Zk54VjZwX01KZVJhdU5ZTTRnV2tQVXVXLVNFTk8tc2ltNnRsUUd4ajhUMlp1R1laVXR6TGxFZ1hVNFo5Z2haRjlNTkdSM2tBc25LUEpFR1Z3Wnh2SHNfdDN3TXYtUFJmVzcxZDlsT1RXQnB6MHc5eTh0S05iWElJbTFIa3c1TmdEdmFpd21XX2lLR19xREk1RDN3TlowVGp1b0t1YmplTTh5aDJHUXpBcEtaV3p6VWN2UVk?oc=5",
-   "published_utc": "2026-12-14T08:13:00Z",
    "first_seen_utc": "2026-12-15T03:57:46Z"
   }
  ]
