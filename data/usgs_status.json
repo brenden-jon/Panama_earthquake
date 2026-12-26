@@ -1,10 +1,10 @@
 {
- "checked_utc": "2026-12-26T06:42:37Z",
+ "checked_utc": "2026-12-26T13:46:16Z",
  "mag": 7.7,
  "alert": "orange",
  "mmi": 8.09,
- "felt": 2035,
- "updated_utc": "2026-12-25T15:51:08Z",
+ "felt": 2036,
+ "updated_utc": "2026-12-26T07:42:55Z",
  "versions": {
   "shakemap": "10",
   "losspager": 1791835152352,
